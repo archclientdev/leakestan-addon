@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "leakestan-addon-v7",
+  "version": "7.0.0",
+  "name": "Leakestan Addon V7",
+  "description": "De-obfuscated source release of the Leakestan Addon V7 for Meteor Client. Chunk forensics: secret-base detection, spawner tracking, fossil radar, storage ESP, amethyst ESP, light-chunk leak detection and cluster analysis.",
+  "authors": [
+    "Dexter"
+  ],
+  "environment": "client",
+  "entrypoints": {
+    "meteor": [
+      "leakestan.LeakestanAddon"
+    ]
+  },
+  "mixins": [
+    "leakestan-addon.mixins.json"
+  ],
+  "custom": {
+    "meteor-client:color": "140, 60, 255"
+  },
+  "depends": {
+    "java": ">=21",
+    "minecraft": "1.21.11",
+    "meteor-client": "*"
+  }
+}
