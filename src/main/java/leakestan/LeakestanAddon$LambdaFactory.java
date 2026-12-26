@@ -11,15 +11,17 @@ import java.lang.invoke.MethodHandles;
 import java.lang.reflect.InvocationTargetException;
 import java.lang.reflect.Method;
 import java.util.Random;
-import leakestan.render.MarkerRenderData;
-import leakestan.render.MarkerDistanceRenderer;
-import leakestan.render.TeleportMarkerRenderer;
+import leakestan.MarkerDistanceRenderer;
+import leakestan.MarkerRenderData;
+import leakestan.TeleportMarkerRenderer;
+import leakestan.internal.ControlFlowGates;
+import leakestan.internal.PoolBootstrap;
 import meteordevelopment.orbit.listeners.LambdaListener;
 
-public class LeakestanAddon$lIlliIlii
+public class LeakestanAddon$LambdaFactory
 implements LambdaListener.Factory {
     public static /* synthetic */ int $g;
-    public static int Qb0qmL86yX;
+    public static int state1;
     public transient int FCAMIzOIFc = 2081505964;
     private static String F;
 
@@ -28,8 +30,8 @@ implements LambdaListener.Factory {
      * Unable to fully structure code
      * Enabled aggressive block sorting
      */
-    public LeakestanAddon$lIlliIlii() {
-        var1_1 = IliIlllilIi.p();
+    public LeakestanAddon$LambdaFactory() {
+        var1_1 = TeleportMarkerRenderer.slotsArray1();
         var4_2 = 817425371 ^ 2064084106;
         super();
         ** GOTO lbl13
@@ -39,7 +41,7 @@ lbl5:
         while (true) {
             v0 = 746501482;
             if (var1_1 != null) {
-                leakestan.obf.StringDecryptor001.C(new leakestan.obf.StringDecryptor001[3]);
+                PoolBootstrap.register(new PoolBootstrap[3]);
             } else {
                 var4_2 = v0 ^ var4_2;
                 if (var1_1 == null) {
@@ -48,7 +50,7 @@ lbl5:
 lbl13:
                 // 3 sources
 
-                v0 = LeakestanAddon$lIlliIlii.zowayotdxzvetrbx(var4_2, 367326001);
+                v0 = LeakestanAddon$LambdaFactory.zowayotdxzvetrbx(var4_2, 367326001);
             }
             var4_2 = v0;
             v1 = 634290884;
@@ -70,9 +72,9 @@ lbl24:
                 // 2 sources
 
                 var4_2 = v1;
-                this.FCAMIzOIFc = 2081505964 ^ LeakestanAddon$lIlliIlii.Qb0qmL86yX;
+                this.FCAMIzOIFc = 2081505964 ^ LeakestanAddon$LambdaFactory.state1;
                 block8: while (true) {
-                    switch ((leakestan.obf.StringDecryptor001.O(var4_2) + 1205324600 - 1446507691 - 1015755956 ^ 686014451) - 1527166343 - 206287203) {
+                    switch ((ControlFlowGates.O(var4_2) + 1205324600 - 1446507691 - 1015755956 ^ 686014451) - 1527166343 - 206287203) {
                         case -1288693547: {
                             continue block8;
                         }
@@ -96,16 +98,16 @@ lbl24:
      */
     public MethodHandles.Lookup create(Method method, Class clazz) throws InvocationTargetException, IllegalAccessException {
         Object[] objectArray;
-        leakestan.obf.StringDecryptor001[] iliIlllilIiArray = IliIlllilIi.p();
+        PoolBootstrap[] poolBootstrapArray = TeleportMarkerRenderer.slotsArray1();
         int n = 2085383099;
         do {
             n = n ^ (0x424F4054 ^ 0x2F63727E);
-        } while (iliIlllilIiArray != null);
+        } while (poolBootstrapArray != null);
         int n2 = n;
         n2 = 0x1EF2A3B4 ^ n2;
         do {
             objectArray = new Object[2];
-        } while (iliIlllilIiArray != null);
+        } while (poolBootstrapArray != null);
         objectArray[0] = clazz;
         objectArray[1] = MethodHandles.lookup();
         return (MethodHandles.Lookup)method.invoke(null, objectArray);
@@ -115,15 +117,15 @@ lbl24:
      * Enabled aggressive block sorting
      */
     static {
-        if (LeakestanAddon$lIlliIlii.j() != null) {
-            LeakestanAddon$lIlliIlii.E("IbvLJb");
+        if (LeakestanAddon$LambdaFactory.j() != null) {
+            LeakestanAddon$LambdaFactory.E("IbvLJb");
         }
-        Qb0qmL86yX = 0;
+        state1 = 0;
         int n = 0x67114194 ^ (0x11A4B72F ^ Integer.parseInt("1810280118"));
         int n2 = new Random(3072745574584681665L).nextInt();
-        Qb0qmL86yX = 0xCD50222B ^ n2;
+        state1 = 0xCD50222B ^ n2;
         n = 0x49F94FD1 ^ n;
-        $g = 579109395 * IilliliilIIi.lIIlIliIIlIl ^ -677501896 + IiIlliIliiIl.liiliiliiiliil;
+        $g = 579109395 * MarkerDistanceRenderer.state5 ^ -677501896 + MarkerRenderData.state6;
     }
 
     /*
@@ -134,20 +136,20 @@ lbl24:
         int n;
         int n2;
         block3: {
-            leakestan.obf.StringDecryptor001[] iliIlllilIiArray;
+            PoolBootstrap[] poolBootstrapArray;
             block2: {
-                iliIlllilIiArray = IliIlllilIi.p();
+                poolBootstrapArray = TeleportMarkerRenderer.slotsArray1();
                 n2 = 2056653620;
-                if (iliIlllilIiArray == null) break block2;
+                if (poolBootstrapArray == null) break block2;
                 n = n2;
                 n2 = 0xCDC9A20 ^ n;
-                if (iliIlllilIiArray == null) break block3;
+                if (poolBootstrapArray == null) break block3;
             }
             do {
                 int n3 = n2 ^ (0x42FE5B86 ^ 0x537230D2);
                 n = n2;
                 n2 = 0xCDC9A20 ^ n;
-            } while (iliIlllilIiArray != null);
+            } while (poolBootstrapArray != null);
         }
         n = n2;
     }
@@ -164,4 +166,3 @@ lbl24:
         return F;
     }
 }
-

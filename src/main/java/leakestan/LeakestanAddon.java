@@ -9,8 +9,9 @@
 package leakestan;
 
 import java.util.Random;
-import leakestan.render.MarkerTextRenderer;
-import leakestan.render.TeleportMarkerRenderer;
+import leakestan.MarkerTextRenderer;
+import leakestan.TeleportMarkerRenderer;
+import leakestan.internal.PoolBootstrap;
 import meteordevelopment.meteorclient.addons.MeteorAddon;
 import meteordevelopment.meteorclient.systems.modules.Category;
 import meteordevelopment.meteorclient.systems.modules.Modules;
@@ -24,7 +25,7 @@ extends MeteorAddon {
     public static Category ESP;
     public static /* synthetic */ int $g;
     public static /* synthetic */ int $hk;
-    public static int n4irR7GFFe;
+    public static int state1;
     public transient int gmoVgsudgx = 1899153048;
     private static String g;
 
@@ -34,14 +35,14 @@ extends MeteorAddon {
     public LeakestanAddon() {
         block7: {
             block8: {
-                var1_1 = IliIlllilIi.p();
+                var1_1 = TeleportMarkerRenderer.slotsArray1();
                 break block8;
 lbl3:
                 // 1 sources
 
                 while (true) {
-                    if (leakestan.obf.StringDecryptor001.V() != null) {
-                        IliIlllilIi.j(new leakestan.obf.StringDecryptor001[4]);
+                    if (PoolBootstrap.check() != null) {
+                        TeleportMarkerRenderer.registerSlots17(new PoolBootstrap[4]);
                     }
                     return;
                 }
@@ -70,7 +71,7 @@ lbl13:
                                 break;
                             }
                         }
-                        v2 = v2 ^ LeakestanAddon.n4irR7GFFe;
+                        v2 = v2 ^ LeakestanAddon.state1;
                         ** continue;
                         this.gmoVgsudgx = v2;
                         v1 = LeakestanAddon.qjxopmtsgbuktxak(var4_2, 1452227016);
@@ -99,10 +100,11 @@ lbl13:
         /*
          * This method has failed to decompile.  When submitting a bug report, please provide this stack trace, and (if you hold appropriate legal rights) the relevant class file.
          * 
-         * org.benf.cfr.reader.util.ConfusedCFRException: Extractable last case doesn't follow previous, and can't clone.
-         *     at org.benf.cfr.reader.bytecode.analysis.opgraph.op3rewriters.SwitchReplacer.examineSwitchContiguity(SwitchReplacer.java:611)
-         *     at org.benf.cfr.reader.bytecode.analysis.opgraph.op3rewriters.SwitchReplacer.replaceRawSwitches(SwitchReplacer.java:94)
-         *     at org.benf.cfr.reader.bytecode.CodeAnalyser.getAnalysisInner(CodeAnalyser.java:517)
+         * org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [24[UNCONDITIONALDOLOOP]], but top level block is 25[UNCONDITIONALDOLOOP]
+         *     at org.benf.cfr.reader.bytecode.analysis.opgraph.Op04StructuredStatement.processEndingBlocks(Op04StructuredStatement.java:435)
+         *     at org.benf.cfr.reader.bytecode.analysis.opgraph.Op04StructuredStatement.buildNestedBlocks(Op04StructuredStatement.java:484)
+         *     at org.benf.cfr.reader.bytecode.analysis.opgraph.Op03SimpleStatement.createInitialStructuredBlock(Op03SimpleStatement.java:736)
+         *     at org.benf.cfr.reader.bytecode.CodeAnalyser.getAnalysisInner(CodeAnalyser.java:850)
          *     at org.benf.cfr.reader.bytecode.CodeAnalyser.getAnalysisOrWrapFail(CodeAnalyser.java:278)
          *     at org.benf.cfr.reader.bytecode.CodeAnalyser.getAnalysis(CodeAnalyser.java:201)
          *     at org.benf.cfr.reader.entities.attributes.AttributeCode.analyse(AttributeCode.java:94)
@@ -123,7 +125,7 @@ lbl13:
         block6: {
             block7: {
                 block5: {
-                    var1_1 = IliIlllilIi.p();
+                    var1_1 = TeleportMarkerRenderer.slotsArray1();
                     ** GOTO lbl14
                     while (true) {
                         var4_2 = v0 ^ var4_2;
@@ -182,14 +184,14 @@ lbl32:
      */
     public String getPackage() {
         int n;
-        leakestan.obf.StringDecryptor001[] iliIlllilIiArray = IliIlllilIi.p();
+        PoolBootstrap[] poolBootstrapArray = TeleportMarkerRenderer.slotsArray1();
         int n2 = 1571006844;
         do {
             n = n2 ^ (0x5B72960F ^ 0x2CF33A0E);
             n2 = 0x50AB9442 ^ n;
-        } while (iliIlllilIiArray != null);
+        } while (poolBootstrapArray != null);
         n = n2;
-        return "lilliIl.Iliili.IlIllll";
+        return "leakestan";
     }
 
     /*
@@ -199,13 +201,13 @@ lbl32:
         if (LeakestanAddon.Z() == null) {
             LeakestanAddon.K("E6uRK");
         }
-        n4irR7GFFe = 0;
+        state1 = 0;
         int n = 0x7FBAA3B7 ^ (0x3EE92815 ^ Integer.parseInt("135119292"));
         int n2 = new Random(-2062678425091180131L).nextInt();
-        n4irR7GFFe = 0x24883684 ^ n2;
+        state1 = 0x24883684 ^ n2;
         n = 0x734F96DE ^ n;
         $hk = LeakestanAddon.$h();
-        $g = 1429751397 + IIIllIIliIIl.ilIililIiIilil ^ 1053787167 * IIIllIIliIIl.ilIililIiIilil;
+        $g = 1429751397 + MarkerTextRenderer.state7 ^ 1053787167 * MarkerTextRenderer.state7;
         n = 0x725C1D48 ^ n;
         Category category = new Category("Leakestan Addon V7");
         CATEGORY = category;
@@ -220,10 +222,11 @@ lbl32:
         /*
          * This method has failed to decompile.  When submitting a bug report, please provide this stack trace, and (if you hold appropriate legal rights) the relevant class file.
          * 
-         * org.benf.cfr.reader.util.ConfusedCFRException: Extractable last case doesn't follow previous, and can't clone.
-         *     at org.benf.cfr.reader.bytecode.analysis.opgraph.op3rewriters.SwitchReplacer.examineSwitchContiguity(SwitchReplacer.java:611)
-         *     at org.benf.cfr.reader.bytecode.analysis.opgraph.op3rewriters.SwitchReplacer.replaceRawSwitches(SwitchReplacer.java:94)
-         *     at org.benf.cfr.reader.bytecode.CodeAnalyser.getAnalysisInner(CodeAnalyser.java:517)
+         * org.benf.cfr.reader.util.ConfusedCFRException: Tried to end blocks [66[CATCHBLOCK]], but top level block is 13[SWITCH]
+         *     at org.benf.cfr.reader.bytecode.analysis.opgraph.Op04StructuredStatement.processEndingBlocks(Op04StructuredStatement.java:435)
+         *     at org.benf.cfr.reader.bytecode.analysis.opgraph.Op04StructuredStatement.buildNestedBlocks(Op04StructuredStatement.java:484)
+         *     at org.benf.cfr.reader.bytecode.analysis.opgraph.Op03SimpleStatement.createInitialStructuredBlock(Op03SimpleStatement.java:736)
+         *     at org.benf.cfr.reader.bytecode.CodeAnalyser.getAnalysisInner(CodeAnalyser.java:850)
          *     at org.benf.cfr.reader.bytecode.CodeAnalyser.getAnalysisOrWrapFail(CodeAnalyser.java:278)
          *     at org.benf.cfr.reader.bytecode.CodeAnalyser.getAnalysis(CodeAnalyser.java:201)
          *     at org.benf.cfr.reader.entities.attributes.AttributeCode.analyse(AttributeCode.java:94)

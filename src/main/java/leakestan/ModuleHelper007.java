@@ -1,0 +1,13 @@
+/*
+ * Decompiled with CFR 0.152.
+ * 
+ * Could not load the following classes:
+ *  net.minecraft.class_1923
+ */
+package leakestan;
+
+import net.minecraft.class_1923;
+
+public interface ModuleHelper007 {
+    public void G(class_1923 var1);
+}
