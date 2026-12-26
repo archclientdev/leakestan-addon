@@ -3307,7 +3307,7 @@ lbl21:
         threadState1 = new ThreadLocal<T>();
         LightChunkModule.y();
         state6 = (Integer)LightChunkModule.helper7()[2128921562 + opaqueSeed13 ^ opaqueSeed12 ^ (1453430063 + opaqueSeed13 ^ opaqueSeed12) ^ (-816131733 + opaqueSeed13 ^ opaqueSeed12)];
-        state7 = 1495477717 - (ChunkAlertRegistry.$g ^ (-389357721 + opaqueSeed13 ^ opaqueSeed12)) - (118194085 + opaqueSeed13 ^ opaqueSeed12) ^ (2113156689 + opaqueSeed13 ^ opaqueSeed12) * ModuleHelper006.state4;
+        state7 = 1495477717 - (ChunkAlertRegistry.opaqueSeedJ ^ (-389357721 + opaqueSeed13 ^ opaqueSeed12)) - (118194085 + opaqueSeed13 ^ opaqueSeed12) ^ (2113156689 + opaqueSeed13 ^ opaqueSeed12) * ModuleHelper006.state4;
     }
 
     /*

@@ -548,7 +548,7 @@ lbl227:
         opaqueSeed10 = -516545367;
         opaqueSeed9 = -1900155541;
         BaseSiteDetector.helper1();
-        state8 = ModuleHelper014.state1 * (flowTable1[-1383610175 + opaqueSeed10 ^ opaqueSeed9] ^ (-691730322 + opaqueSeed10 ^ opaqueSeed9)) ^ ChunkPacketClassifier.$g + (flowTable1[-1383610174 + opaqueSeed10 ^ opaqueSeed9] ^ (-1028056937 + opaqueSeed10 ^ opaqueSeed9));
+        state8 = ModuleHelper014.state1 * (flowTable1[-1383610175 + opaqueSeed10 ^ opaqueSeed9] ^ (-691730322 + opaqueSeed10 ^ opaqueSeed9)) ^ ChunkPacketClassifier.opaqueSeedJ + (flowTable1[-1383610174 + opaqueSeed10 ^ opaqueSeed9] ^ (-1028056937 + opaqueSeed10 ^ opaqueSeed9));
     }
 
     public BaseSiteDetector() {

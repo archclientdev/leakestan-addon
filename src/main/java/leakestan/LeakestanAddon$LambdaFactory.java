@@ -20,7 +20,7 @@ import meteordevelopment.orbit.listeners.LambdaListener;
 
 public class LeakestanAddon$LambdaFactory
 implements LambdaListener.Factory {
-    public static /* synthetic */ int $g;
+    public static /* synthetic */ int opaqueSeedJ;
     public static int state1;
     public transient int FCAMIzOIFc = 2081505964;
     private static String F;
@@ -125,14 +125,14 @@ lbl24:
         int n2 = new Random(3072745574584681665L).nextInt();
         state1 = 0xCD50222B ^ n2;
         n = 0x49F94FD1 ^ n;
-        $g = 579109395 * MarkerDistanceRenderer.state5 ^ -677501896 + MarkerRenderData.state6;
+        opaqueSeedJ = 579109395 * MarkerDistanceRenderer.state5 ^ -677501896 + MarkerRenderData.state6;
     }
 
     /*
      * Handled impossible loop by duplicating code
      * Enabled aggressive block sorting
      */
-    public static /* synthetic */ void $p() {
+    public static /* synthetic */ void bootstrapHook() {
         int n;
         int n2;
         block3: {

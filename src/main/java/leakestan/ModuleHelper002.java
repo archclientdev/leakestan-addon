@@ -66,7 +66,7 @@ public class ModuleHelper002 {
         opaqueSeed8 = -308959071;
         opaqueSeed7 = -458032085;
         ModuleHelper002.helper3();
-        state4 = (flowTable5[-149073015 + opaqueSeed8 ^ opaqueSeed7] ^ (-2089205433 + opaqueSeed8 ^ opaqueSeed7)) * ChunkHelper001.$g ^ ModuleHelper001.state4 + (flowTable5[-149073014 + opaqueSeed8 ^ opaqueSeed7] ^ (1687187550 + opaqueSeed8 ^ opaqueSeed7));
+        state4 = (flowTable5[-149073015 + opaqueSeed8 ^ opaqueSeed7] ^ (-2089205433 + opaqueSeed8 ^ opaqueSeed7)) * ChunkHelper001.opaqueSeedJ ^ ModuleHelper001.state4 + (flowTable5[-149073014 + opaqueSeed8 ^ opaqueSeed7] ^ (1687187550 + opaqueSeed8 ^ opaqueSeed7));
     }
 
     public static void helper3() {

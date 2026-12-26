@@ -14,8 +14,8 @@ extends Record {
     public long chunkKey;
     public int sectionY;
     public ChunkAlertRegistry.LightKind track;
-    public static /* synthetic */ int $g;
-    public static /* synthetic */ int $hk;
+    public static /* synthetic */ int opaqueSeedJ;
+    public static /* synthetic */ int opaqueSeedK;
 
     /*
      * Enabled aggressive block sorting
@@ -58,15 +58,15 @@ extends Record {
      * Lifted jumps to return sites
      */
     static {
-        $hk = ChunkAlertRegistry$Pending.$h();
-        $g = LeakestanAddon$LambdaFactory.$g + 1640781251 ^ 1948704339 * MarkerScreenRenderer.state11;
+        opaqueSeedK = ChunkAlertRegistry$Pending.opaqueGate();
+        opaqueSeedJ = LeakestanAddon$LambdaFactory.opaqueSeedJ + 1640781251 ^ 1948704339 * MarkerScreenRenderer.state11;
     }
 
     /*
      * Enabled force condition propagation
      * Lifted jumps to return sites
      */
-    public static /* synthetic */ void $p() {
+    public static /* synthetic */ void bootstrapHook() {
     }
 
     /*
@@ -74,7 +74,7 @@ extends Record {
      * Enabled unnecessary exception pruning
      * Enabled aggressive exception aggregation
      */
-    public static /* synthetic */ int $h() {
+    public static /* synthetic */ int opaqueGate() {
         long l = -4148653489034259263L;
         for (int i = 0; i < 16; l ^= l >>> 29, ++i) {
             l = l * 1925483103L + (long)i;

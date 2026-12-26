@@ -44,6 +44,6 @@ extends Enum {
      * Enabled force condition propagation
      * Lifted jumps to return sites
      */
-    public static /* synthetic */ void $p() {
+    public static /* synthetic */ void bootstrapHook() {
     }
 }

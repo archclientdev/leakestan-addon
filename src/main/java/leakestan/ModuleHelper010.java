@@ -28,8 +28,8 @@ import net.minecraft.class_2769;
  * Exception performing whole class analysis ignored.
  */
 public class ModuleHelper010 {
-    public static /* synthetic */ int $g;
-    public static /* synthetic */ int $hk;
+    public static /* synthetic */ int opaqueSeedJ;
+    public static /* synthetic */ int opaqueSeedK;
 
     /*
      * Enabled aggressive block sorting
@@ -118,8 +118,8 @@ public class ModuleHelper010 {
      * Enabled aggressive block sorting
      */
     static {
-        $hk = ModuleHelper010.$h();
-        $g = -314980660 + StorageEspModule.state3 ^ -1121995083 * RecordData001.state2;
+        opaqueSeedK = ModuleHelper010.opaqueGate();
+        opaqueSeedJ = -314980660 + StorageEspModule.state3 ^ -1121995083 * RecordData001.state2;
     }
 
     /*
@@ -127,7 +127,7 @@ public class ModuleHelper010 {
      * Enabled unnecessary exception pruning
      * Enabled aggressive exception aggregation
      */
-    public static /* synthetic */ int $h() {
+    public static /* synthetic */ int opaqueGate() {
         long l = -1443473011983610761L;
         for (int i = 0; i < 16; l ^= l >>> 29, ++i) {
             l = l * 2277069287L + (long)i;

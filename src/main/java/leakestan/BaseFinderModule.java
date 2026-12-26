@@ -10983,7 +10983,7 @@ lbl84:
         state47 = 6;
         BaseFinderModule.t();
         state15 = (Integer)BaseFinderModule.helper22()[0xEF132672 ^ 0xDDCABF23 ^ 0x32D99952];
-        state60 = 525634423 - ~ChunkAlertRegistry$Pending.$g - 1 ^ ChunkEventQueue.$g * -314531701;
+        state60 = 525634423 - ~ChunkAlertRegistry$Pending.opaqueSeedJ - 1 ^ ChunkEventQueue.opaqueSeedJ * -314531701;
         state36 = new int[][]{{1, 0}, {-1, 0}, {0, 1}, {0, -1}};
     }
 

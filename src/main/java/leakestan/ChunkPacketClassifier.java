@@ -16,7 +16,7 @@ public class ChunkPacketClassifier {
     public ChunkPacketClassifier$Kind kind;
     public int payloadLength;
     public int[] counts;
-    public static /* synthetic */ int $g;
+    public static /* synthetic */ int opaqueSeedJ;
 
     /*
      * Enabled aggressive block sorting
@@ -116,13 +116,13 @@ public class ChunkPacketClassifier {
     }
 
     static {
-        $g = 1505646292 - ~ChunkAlertRegistry$Pending.$g - 1 ^ 1627379489 * MarkerScreenRenderer.state11;
+        opaqueSeedJ = 1505646292 - ~ChunkAlertRegistry$Pending.opaqueSeedJ - 1 ^ 1627379489 * MarkerScreenRenderer.state11;
     }
 
     /*
      * Enabled force condition propagation
      * Lifted jumps to return sites
      */
-    public static /* synthetic */ void $p() {
+    public static /* synthetic */ void bootstrapHook() {
     }
 }

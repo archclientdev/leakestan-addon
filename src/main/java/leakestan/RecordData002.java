@@ -2612,7 +2612,7 @@ lbl300:
         state6 = new Object[flowTable7[40] ^ (-2096867348 + opaqueSeed9 ^ opaqueSeed8)];
         RecordData002.state6[RecordData002.flowTable7[775132814 + RecordData002.opaqueSeed9 ^ RecordData002.opaqueSeed8] ^ (-993143465 + RecordData002.opaqueSeed9 ^ RecordData002.opaqueSeed8)] = flowTable7[775132817 + opaqueSeed9 ^ opaqueSeed8] ^ 0xFEE1264B;
         RecordData002.state6[RecordData002.flowTable7[775132807 + RecordData002.opaqueSeed9 ^ RecordData002.opaqueSeed8] ^ (-592398976 + RecordData002.opaqueSeed9 ^ RecordData002.opaqueSeed8)] = flowTable7[775132806 + opaqueSeed9 ^ opaqueSeed8] ^ (1152592029 + opaqueSeed9 ^ opaqueSeed8);
-        state2 = ChunkHelper002.$g * (flowTable7[775132813 + opaqueSeed9 ^ opaqueSeed8] ^ (476920573 + opaqueSeed9 ^ opaqueSeed8)) ^ HashReportModule.state6 - (flowTable7[775132818 + opaqueSeed9 ^ opaqueSeed8] ^ (-490490035 + opaqueSeed9 ^ opaqueSeed8) ^ (flowTable7[775132819 + opaqueSeed9 ^ opaqueSeed8] ^ (1185433963 + opaqueSeed9 ^ opaqueSeed8))) - (flowTable7[775132820 + opaqueSeed9 ^ opaqueSeed8] ^ (-1072616353 + opaqueSeed9 ^ opaqueSeed8));
+        state2 = ChunkHelper002.opaqueSeedJ * (flowTable7[775132813 + opaqueSeed9 ^ opaqueSeed8] ^ (476920573 + opaqueSeed9 ^ opaqueSeed8)) ^ HashReportModule.state6 - (flowTable7[775132818 + opaqueSeed9 ^ opaqueSeed8] ^ (-490490035 + opaqueSeed9 ^ opaqueSeed8) ^ (flowTable7[775132819 + opaqueSeed9 ^ opaqueSeed8] ^ (1185433963 + opaqueSeed9 ^ opaqueSeed8))) - (flowTable7[775132820 + opaqueSeed9 ^ opaqueSeed8] ^ (-1072616353 + opaqueSeed9 ^ opaqueSeed8));
     }
 
     public static /* synthetic */ int helper5(RecordData002 recordData002) {

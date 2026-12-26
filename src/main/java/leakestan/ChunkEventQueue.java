@@ -17,8 +17,8 @@ import net.minecraft.class_6606;
  */
 public class ChunkEventQueue {
     public static ConcurrentLinkedQueue QUEUE;
-    public static /* synthetic */ int $g;
-    public static /* synthetic */ int $hk;
+    public static /* synthetic */ int opaqueSeedJ;
+    public static /* synthetic */ int opaqueSeedK;
 
     public static void offer(int n, int n2, class_6606 class_66062) {
         block0: {
@@ -31,8 +31,8 @@ public class ChunkEventQueue {
      * Enabled aggressive block sorting
      */
     static {
-        $hk = ChunkEventQueue.$h();
-        $g = ClusterRenderData.state4 * 1423098905 ^ ChunkRegion.state1 + 497641565;
+        opaqueSeedK = ChunkEventQueue.opaqueGate();
+        opaqueSeedJ = ClusterRenderData.state4 * 1423098905 ^ ChunkRegion.state1 + 497641565;
         QUEUE = new ConcurrentLinkedQueue<E>();
     }
 
@@ -40,7 +40,7 @@ public class ChunkEventQueue {
      * Enabled force condition propagation
      * Lifted jumps to return sites
      */
-    public static /* synthetic */ void $p() {
+    public static /* synthetic */ void bootstrapHook() {
     }
 
     /*
@@ -48,7 +48,7 @@ public class ChunkEventQueue {
      * Enabled unnecessary exception pruning
      * Enabled aggressive exception aggregation
      */
-    public static /* synthetic */ int $h() {
+    public static /* synthetic */ int opaqueGate() {
         long l = -1616233981786587771L;
         for (int i = 0; i < 16; l ^= l >>> 29, ++i) {
             l = l * -624564271L + (long)i;

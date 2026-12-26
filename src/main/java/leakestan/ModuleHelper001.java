@@ -110,7 +110,7 @@ public class ModuleHelper001 {
         opaqueSeed5 = -286208373;
         ModuleHelper001.helper5();
         threadState1 = new ThreadLocal<T>();
-        state4 = (flowTable2[-2060380077 + opaqueSeed6 ^ opaqueSeed5] ^ (758731016 + opaqueSeed6 ^ opaqueSeed5)) - (ChunkEventQueue$Arrival.$g ^ (flowTable2[-2060380078 + opaqueSeed6 ^ opaqueSeed5] ^ (-1314298588 + opaqueSeed6 ^ opaqueSeed5))) - (flowTable2[-2060380076 + opaqueSeed6 ^ opaqueSeed5] ^ (2063271845 + opaqueSeed6 ^ opaqueSeed5)) ^ (flowTable2[-2060380067 + opaqueSeed6 ^ opaqueSeed5] ^ (-563739537 + opaqueSeed6 ^ opaqueSeed5)) * MinecartTrackerModule.state14;
+        state4 = (flowTable2[-2060380077 + opaqueSeed6 ^ opaqueSeed5] ^ (758731016 + opaqueSeed6 ^ opaqueSeed5)) - (ChunkEventQueue$Arrival.opaqueSeedJ ^ (flowTable2[-2060380078 + opaqueSeed6 ^ opaqueSeed5] ^ (-1314298588 + opaqueSeed6 ^ opaqueSeed5))) - (flowTable2[-2060380076 + opaqueSeed6 ^ opaqueSeed5] ^ (2063271845 + opaqueSeed6 ^ opaqueSeed5)) ^ (flowTable2[-2060380067 + opaqueSeed6 ^ opaqueSeed5] ^ (-563739537 + opaqueSeed6 ^ opaqueSeed5)) * MinecartTrackerModule.state14;
     }
 
     /*

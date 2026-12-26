@@ -18,8 +18,8 @@ extends Record {
     public int chunkZ;
     public class_6606 data;
     public long arrivalNanos;
-    public static /* synthetic */ int $g;
-    public static /* synthetic */ int $hk;
+    public static /* synthetic */ int opaqueSeedJ;
+    public static /* synthetic */ int opaqueSeedK;
 
     /*
      * Enabled aggressive block sorting
@@ -66,8 +66,8 @@ extends Record {
      * Enabled aggressive block sorting
      */
     static {
-        $hk = ChunkEventQueue$Arrival.$h();
-        $g = ClusterRingRenderer.state1 - ~526705202 - 1 ^ MarkerGrid.state6 * 314012723;
+        opaqueSeedK = ChunkEventQueue$Arrival.opaqueGate();
+        opaqueSeedJ = ClusterRingRenderer.state1 - ~526705202 - 1 ^ MarkerGrid.state6 * 314012723;
     }
 
     /*
@@ -75,7 +75,7 @@ extends Record {
      * Enabled unnecessary exception pruning
      * Enabled aggressive exception aggregation
      */
-    public static /* synthetic */ int $h() {
+    public static /* synthetic */ int opaqueGate() {
         long l = -6333583752058018595L;
         for (int i = 0; i < 16; l ^= l >>> 29, ++i) {
             l = l * 308787655L + (long)i;

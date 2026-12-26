@@ -68,7 +68,7 @@ public class ClusterDetector {
         opaqueSeed14 = 67106443;
         opaqueSeed13 = -433862637;
         ClusterDetector.helper21();
-        state8 = ChunkEventQueue.$g * (flowTable3[-500969082 + opaqueSeed14 ^ opaqueSeed13] ^ (-1554831101 + opaqueSeed14 ^ opaqueSeed13)) ^ (flowTable3[-500969080 + opaqueSeed14 ^ opaqueSeed13] ^ (2061251307 + opaqueSeed14 ^ opaqueSeed13)) - (RecordData001.state2 ^ (flowTable3[-500969081 + opaqueSeed14 ^ opaqueSeed13] ^ (1309383859 + opaqueSeed14 ^ opaqueSeed13))) - (flowTable3[-500969083 + opaqueSeed14 ^ opaqueSeed13] ^ (-1417664861 + opaqueSeed14 ^ opaqueSeed13));
+        state8 = ChunkEventQueue.opaqueSeedJ * (flowTable3[-500969082 + opaqueSeed14 ^ opaqueSeed13] ^ (-1554831101 + opaqueSeed14 ^ opaqueSeed13)) ^ (flowTable3[-500969080 + opaqueSeed14 ^ opaqueSeed13] ^ (2061251307 + opaqueSeed14 ^ opaqueSeed13)) - (RecordData001.state2 ^ (flowTable3[-500969081 + opaqueSeed14 ^ opaqueSeed13] ^ (1309383859 + opaqueSeed14 ^ opaqueSeed13))) - (flowTable3[-500969083 + opaqueSeed14 ^ opaqueSeed13] ^ (-1417664861 + opaqueSeed14 ^ opaqueSeed13));
     }
 
     public static /* synthetic */ void helper3(ClusterDetector clusterDetector, double d) {

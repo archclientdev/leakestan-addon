@@ -179,7 +179,7 @@ public class HudHelper001 {
         opaqueSeed15 = 131413739;
         opaqueSeed14 = -908640167;
         HudHelper001.helper9();
-        state3 = (flowTable7[-1040053907 + opaqueSeed15 ^ opaqueSeed14] ^ (-517235398 + opaqueSeed15 ^ opaqueSeed14)) * ChunkEventQueue.$g ^ StorageEspModule.state3 + (flowTable7[-1040053906 + opaqueSeed15 ^ opaqueSeed14] ^ (801148868 + opaqueSeed15 ^ opaqueSeed14));
+        state3 = (flowTable7[-1040053907 + opaqueSeed15 ^ opaqueSeed14] ^ (-517235398 + opaqueSeed15 ^ opaqueSeed14)) * ChunkEventQueue.opaqueSeedJ ^ StorageEspModule.state3 + (flowTable7[-1040053906 + opaqueSeed15 ^ opaqueSeed14] ^ (801148868 + opaqueSeed15 ^ opaqueSeed14));
     }
 
     public static /* synthetic */ double helper22(HudHelper001 hudHelper001) {

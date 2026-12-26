@@ -12904,7 +12904,7 @@ lbl230:
         int n18 = -874443104 + opaqueSeed55 ^ opaqueSeed54;
         int n19 = 229478504 + opaqueSeed55 ^ opaqueSeed54;
         int n20 = -874443096 + opaqueSeed55 ^ opaqueSeed54;
-        state8 = (-1649034507 + opaqueSeed55 ^ opaqueSeed54) + ChunkAlertRegistry$Pending.$g ^ (271465721 + opaqueSeed55 ^ opaqueSeed54) * ModuleHelper011.state4;
+        state8 = (-1649034507 + opaqueSeed55 ^ opaqueSeed54) + ChunkAlertRegistry$Pending.opaqueSeedJ ^ (271465721 + opaqueSeed55 ^ opaqueSeed54) * ModuleHelper011.state4;
         int[][] nArrayArray = new int[-874443096 + opaqueSeed55 ^ opaqueSeed54][];
         int[] nArray = new int[3];
         nArray[-874443094 + ClusterAnalyzerModule.opaqueSeed55 ^ ClusterAnalyzerModule.opaqueSeed54] = -874443095 + opaqueSeed55 ^ opaqueSeed54;

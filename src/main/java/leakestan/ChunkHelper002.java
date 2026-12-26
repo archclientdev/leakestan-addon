@@ -23,7 +23,7 @@ public class ChunkHelper002 {
     public ChunkPacketClassifier[] skyValues;
     public long[] blockUpdatedNanos;
     public long[] skyUpdatedNanos;
-    public static /* synthetic */ int $g;
+    public static /* synthetic */ int opaqueSeedJ;
 
     /*
      * Enabled aggressive block sorting
@@ -49,6 +49,6 @@ public class ChunkHelper002 {
      * Lifted jumps to return sites
      */
     static {
-        $g = 384254470 + MarkerScreenRenderer.state11 ^ -325450731 * ChunkRegion.state1;
+        opaqueSeedJ = 384254470 + MarkerScreenRenderer.state11 ^ -325450731 * ChunkRegion.state1;
     }
 }

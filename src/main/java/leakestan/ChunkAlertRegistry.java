@@ -50,7 +50,7 @@ public class ChunkAlertRegistry {
     public static int DETECTION_CUTOFF_Y;
     public static int MAX_DRAIN_PER_TICK;
     public class_638 lastWorld;
-    public static /* synthetic */ int $g;
+    public static /* synthetic */ int opaqueSeedJ;
 
     public static void register() {
         MeteorClient.EVENT_BUS.subscribe((Object)INSTANCE);
@@ -240,7 +240,7 @@ lbl37:
     static {
         MAX_DRAIN_PER_TICK = 4096;
         DETECTION_CUTOFF_Y = 1;
-        $g = TeleportMarkerRenderer.state10 * -27071433 ^ ClusterRingRenderer.state1 + 694779115;
+        opaqueSeedJ = TeleportMarkerRenderer.state10 * -27071433 ^ ClusterRingRenderer.state1 + 694779115;
         INSTANCE = new ChunkAlertRegistry();
         SNAPSHOTS = new Long2ObjectOpenHashMap();
         ALERTED = new LongOpenHashSet();
@@ -251,7 +251,7 @@ lbl37:
      * Enabled force condition propagation
      * Lifted jumps to return sites
      */
-    public static Object $d(int n, Object[] objectArray) {
+    public static Object bootstrapSelect(int n, Object[] objectArray) {
         switch ((n ^ 0x479DA51F) + 471676412 + 2006913949 + 1204469731 - 830034165 + 874246185) {
             case 633818575: {
                 break;

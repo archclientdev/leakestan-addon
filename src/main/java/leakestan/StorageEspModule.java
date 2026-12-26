@@ -6093,7 +6093,7 @@ lbl3491:
         state4 = new Object[-2106024290 + opaqueSeed33 ^ opaqueSeed32];
         StorageEspModule.state4[-2106024292 + StorageEspModule.opaqueSeed33 ^ StorageEspModule.opaqueSeed32] = -2106024292 + opaqueSeed33 ^ opaqueSeed32;
         StorageEspModule.state4[-2106024293 + StorageEspModule.opaqueSeed33 ^ StorageEspModule.opaqueSeed32] = -2106024292 + opaqueSeed33 ^ opaqueSeed32;
-        state3 = (329228101 + opaqueSeed33 ^ opaqueSeed32) - (ChunkEventQueue$Arrival.$g ^ (-937071639 + opaqueSeed33 ^ opaqueSeed32)) - (-2106024293 + opaqueSeed33 ^ opaqueSeed32) ^ (-740695527 + opaqueSeed33 ^ opaqueSeed32) * MarkerTextRenderer.state7;
+        state3 = (329228101 + opaqueSeed33 ^ opaqueSeed32) - (ChunkEventQueue$Arrival.opaqueSeedJ ^ (-937071639 + opaqueSeed33 ^ opaqueSeed32)) - (-2106024293 + opaqueSeed33 ^ opaqueSeed32) ^ (-740695527 + opaqueSeed33 ^ opaqueSeed32) * MarkerTextRenderer.state7;
     }
 
     public static /* synthetic */ Object[] helper8() {

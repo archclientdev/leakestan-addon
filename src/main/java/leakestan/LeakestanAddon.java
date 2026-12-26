@@ -23,10 +23,10 @@ public class LeakestanAddon
 extends MeteorAddon {
     public static Category CATEGORY;
     public static Category ESP;
-    public static /* synthetic */ int $g;
-    public static /* synthetic */ int $hk;
+    public static /* synthetic */ int opaqueSeedJ;
+    public static /* synthetic */ int opaqueSeedK;
     public static int state1;
-    public transient int gmoVgsudgx = 1899153048;
+    public transient int opaqueStateX = 1899153048;
     private static String g;
 
     /*
@@ -55,7 +55,7 @@ lbl10:
                 // 1 sources
 
                 block2: while (true) {
-                    var4_2 = LeakestanAddon.qjxopmtsgbuktxak(v1, 998588922);
+                    var4_2 = LeakestanAddon.flowGate(v1, 998588922);
                     if (var1_1 == null) ** continue;
 lbl13:
                     // 2 sources
@@ -73,8 +73,8 @@ lbl13:
                         }
                         v2 = v2 ^ LeakestanAddon.state1;
                         ** continue;
-                        this.gmoVgsudgx = v2;
-                        v1 = LeakestanAddon.qjxopmtsgbuktxak(var4_2, 1452227016);
+                        this.opaqueStateX = v2;
+                        v1 = LeakestanAddon.flowGate(var4_2, 1452227016);
                         if (var1_1 != null) continue block2;
                         var4_2 = v1;
                         ** continue;
@@ -206,8 +206,8 @@ lbl32:
         int n2 = new Random(-2062678425091180131L).nextInt();
         state1 = 0x24883684 ^ n2;
         n = 0x734F96DE ^ n;
-        $hk = LeakestanAddon.$h();
-        $g = 1429751397 + MarkerTextRenderer.state7 ^ 1053787167 * MarkerTextRenderer.state7;
+        opaqueSeedK = LeakestanAddon.opaqueGate();
+        opaqueSeedJ = 1429751397 + MarkerTextRenderer.state7 ^ 1053787167 * MarkerTextRenderer.state7;
         n = 0x725C1D48 ^ n;
         Category category = new Category("Leakestan Addon V7");
         CATEGORY = category;
@@ -218,7 +218,7 @@ lbl32:
     /*
      * Exception decompiling
      */
-    public static /* synthetic */ int $h() {
+    public static /* synthetic */ int opaqueGate() {
         /*
          * This method has failed to decompile.  When submitting a bug report, please provide this stack trace, and (if you hold appropriate legal rights) the relevant class file.
          * 
@@ -240,7 +240,7 @@ lbl32:
         throw new IllegalStateException("Decompilation failed");
     }
 
-    public static int qjxopmtsgbuktxak(int n, int n2) {
+    public static int flowGate(int n, int n2) {
         return n ^ n2;
     }
 

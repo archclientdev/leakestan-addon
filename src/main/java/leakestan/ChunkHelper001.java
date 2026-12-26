@@ -20,8 +20,8 @@ import net.minecraft.class_6606;
  */
 public class ChunkHelper001 {
     public static int NIBBLES_PER_SECTION = 2048;
-    public static /* synthetic */ int $g;
-    public static /* synthetic */ int $hk;
+    public static /* synthetic */ int opaqueSeedJ;
+    public static /* synthetic */ int opaqueSeedK;
 
     /*
      * Unable to fully structure code
@@ -282,8 +282,8 @@ lbl56:
      * Enabled aggressive block sorting
      */
     static {
-        $hk = ChunkHelper001.$h();
-        $g = -360919455 + LeakestanAddon.$g ^ -57955829 * MarkerTextRenderer.state7;
+        opaqueSeedK = ChunkHelper001.opaqueGate();
+        opaqueSeedJ = -360919455 + LeakestanAddon.opaqueSeedJ ^ -57955829 * MarkerTextRenderer.state7;
     }
 
     /*
@@ -291,7 +291,7 @@ lbl56:
      * Enabled unnecessary exception pruning
      * Enabled aggressive exception aggregation
      */
-    public static /* synthetic */ int $h() {
+    public static /* synthetic */ int opaqueGate() {
         int n;
         block5: {
             int n2;

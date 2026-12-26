@@ -2233,7 +2233,7 @@ lbl260:
         state10 = 1083885520 + opaqueSeed21 ^ opaqueSeed20;
         MinecartTrackerModule.Z();
         state12 = (Integer)MinecartTrackerModule.helper1()[-7325580 + opaqueSeed21 ^ opaqueSeed20 ^ (920734077 + opaqueSeed21 ^ opaqueSeed20) ^ (-104483270 + opaqueSeed21 ^ opaqueSeed20)];
-        state14 = (-283096535 + opaqueSeed21 ^ opaqueSeed20) * LeakestanAddon$LambdaFactory.$g ^ (-1358129251 + opaqueSeed21 ^ opaqueSeed20) + LeakestanAddon.$g;
+        state14 = (-283096535 + opaqueSeed21 ^ opaqueSeed20) * LeakestanAddon$LambdaFactory.opaqueSeedJ ^ (-1358129251 + opaqueSeed21 ^ opaqueSeed20) + LeakestanAddon.opaqueSeedJ;
     }
 
     public static /* synthetic */ Setting helper9(MinecartTrackerModule minecartTrackerModule) {

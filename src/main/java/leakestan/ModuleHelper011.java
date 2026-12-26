@@ -1756,7 +1756,7 @@ lbl104:
         threadState9 = new ThreadLocal<T>();
         ModuleHelper011.A();
         state8 = (Integer)ModuleHelper011.helper4()[flowTable3[-1267703024 + opaqueSeed11 ^ opaqueSeed10] ^ (440022919 + opaqueSeed11 ^ opaqueSeed10) ^ (flowTable3[-1267703025 + opaqueSeed11 ^ opaqueSeed10] ^ (112545759 + opaqueSeed11 ^ opaqueSeed10)) ^ (flowTable3[-1267703026 + opaqueSeed11 ^ opaqueSeed10] ^ (773727895 + opaqueSeed11 ^ opaqueSeed10))];
-        state4 = (flowTable3[23] ^ (-279525738 + opaqueSeed11 ^ opaqueSeed10)) * ChunkPacketClassifier.$g ^ (flowTable3[-1267703020 + opaqueSeed11 ^ opaqueSeed10] ^ (-72525609 + opaqueSeed11 ^ opaqueSeed10)) + MarkerRenderData.state6;
+        state4 = (flowTable3[23] ^ (-279525738 + opaqueSeed11 ^ opaqueSeed10)) * ChunkPacketClassifier.opaqueSeedJ ^ (flowTable3[-1267703020 + opaqueSeed11 ^ opaqueSeed10] ^ (-72525609 + opaqueSeed11 ^ opaqueSeed10)) + MarkerRenderData.state6;
     }
 
     /*
