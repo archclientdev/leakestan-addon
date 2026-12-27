@@ -2010,31 +2010,6 @@ lbl23:
         throw null;
     }
 
-    private static /* synthetic */ CallSite helper7(MethodHandles.Lookup lookup, String string, MethodType methodType) {
-        int n;
-        if ((opaqueSeed14 & 0) != 0) {
-        }
-        char[] cArray = "\u0000\u001aInconsistent flow at 44901\u0000\u001aInconsistent flow at 48537\u0000\u001aInconsistent flow at 59445\u0000\u001aInconsistent flow at 39934\u0000\u001aInconsistent flow at 22916\u0000\u001aInconsistent flow at 18555\u0000\u001aInconsistent flow at 14122\u0000\u001aInconsistent flow at 15521\u0000\u001aInconsistent flow at 26778\u0000\u001aInconsistent flow at 17697".toCharArray();
-        int n2 = cArray.length;
-        String[] stringArray = new String[-1948323942 + opaqueSeed14 ^ opaqueSeed13];
-        int n3 = -1948323936 + opaqueSeed14 ^ opaqueSeed13;
-        for (int i = -1948323936 + opaqueSeed14 ^ opaqueSeed13; i < n2; i += n) {
-            char c = cArray[i++];
-            char c2 = cArray[i++];
-            n = c << (-1948323952 + opaqueSeed14 ^ opaqueSeed13) | c2;
-            char[] cArray2 = new char[n];
-            for (int j = -1948323936 + opaqueSeed14 ^ opaqueSeed13; j < n; ++j) {
-                cArray2[j] = cArray[i + j];
-            }
-            if ((opaqueSeed13 ^ opaqueSeed13) != 0) {
-            }
-            stringArray[n3++] = new String(cArray2);
-            Arrays.fill(cArray2, (char)(-1948323936 + opaqueSeed14 ^ opaqueSeed13));
-        }
-        Arrays.fill(cArray, (char)(-1948323936 + opaqueSeed14 ^ opaqueSeed13));
-        MethodHandle methodHandle = MethodHandles.constant(String[].class, stringArray);
-        return new ConstantCallSite(methodHandle);
-    }
 
     /*
      * Enabled aggressive block sorting
@@ -2064,14 +2039,10 @@ lbl23:
     }
 
     public static /* synthetic */ Object[] helper8() {
-        if ((opaqueSeed13 ^ opaqueSeed13) != 0) {
-        }
         return state1;
     }
 
     public static /* synthetic */ int helper9(ModuleHelper003 moduleHelper003) {
-        if ((opaqueSeed13 ^ opaqueSeed13) != 0) {
-        }
         return moduleHelper003.state12;
     }
 

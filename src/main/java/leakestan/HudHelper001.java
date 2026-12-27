@@ -62,8 +62,6 @@ public class HudHelper001 {
     }
 
     public static /* synthetic */ class_1799 helper6(HudHelper001 hudHelper001) {
-        if ((opaqueSeed14 ^ opaqueSeed14) != 0) {
-        }
         return hudHelper001.state8;
     }
 
@@ -122,8 +120,6 @@ public class HudHelper001 {
     }
 
     public static /* synthetic */ void helper13(HudHelper001 hudHelper001, String string) {
-        if ((opaqueSeed14 ^ opaqueSeed14) != 0) {
-        }
         hudHelper001.state11 = string;
     }
 
@@ -146,20 +142,14 @@ public class HudHelper001 {
     }
 
     public static /* synthetic */ double helper17(HudHelper001 hudHelper001) {
-        if ((opaqueSeed14 ^ opaqueSeed14) != 0) {
-        }
         return hudHelper001.state12;
     }
 
     public static /* synthetic */ String helper18(HudHelper001 hudHelper001) {
-        if ((opaqueSeed14 ^ opaqueSeed14) != 0) {
-        }
         return hudHelper001.state11;
     }
 
     public static /* synthetic */ double helper19(HudHelper001 hudHelper001) {
-        if ((opaqueSeed14 ^ opaqueSeed14) != 0) {
-        }
         return hudHelper001.state4;
     }
 
@@ -183,14 +173,10 @@ public class HudHelper001 {
     }
 
     public static /* synthetic */ double helper22(HudHelper001 hudHelper001) {
-        if ((opaqueSeed14 ^ opaqueSeed14) != 0) {
-        }
         return hudHelper001.state10;
     }
 
     public static /* synthetic */ void helper23(HudHelper001 hudHelper001, double d) {
-        if ((opaqueSeed14 ^ opaqueSeed14) != 0) {
-        }
         hudHelper001.state10 = d;
     }
 

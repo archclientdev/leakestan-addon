@@ -454,35 +454,6 @@ lbl80:
         return null;
     }
 
-    private static /* synthetic */ CallSite helper4(MethodHandles.Lookup lookup, String string, MethodType methodType) {
-        if ((opaqueSeed2 | 1) == 0) {
-        }
-        char[] cArray = "\u0000\u001aInconsistent flow at 42153".toCharArray();
-        int n = cArray.length;
-        int n2 = 313572902 + opaqueSeed3 ^ opaqueSeed2;
-        String[] stringArray = new String[313572901 + opaqueSeed3 ^ opaqueSeed2];
-        int n3 = 313572902 + opaqueSeed3 ^ opaqueSeed2;
-        while (true) {
-            if ((opaqueSeed3 & 0) != 0) {
-            }
-            if (n2 >= n) break;
-            char c = cArray[n2++];
-            char c2 = cArray[n2++];
-            int n4 = c << (313572886 + opaqueSeed3 ^ opaqueSeed2) | c2;
-            char[] cArray2 = new char[n4];
-            for (int i = 313572902 + opaqueSeed3 ^ opaqueSeed2; i < n4; ++i) {
-                cArray2[i] = cArray[n2 + i];
-                if ((opaqueSeed2 | 1) != 0) continue;
-                throw null;
-            }
-            stringArray[n3++] = new String(cArray2);
-            Arrays.fill(cArray2, (char)(313572902 + opaqueSeed3 ^ opaqueSeed2));
-            n2 += n4;
-        }
-        Arrays.fill(cArray, (char)(313572902 + opaqueSeed3 ^ opaqueSeed2));
-        MethodHandle methodHandle = MethodHandles.constant(String[].class, stringArray);
-        return new ConstantCallSite(methodHandle);
-    }
 
     /*
      * Unable to fully structure code

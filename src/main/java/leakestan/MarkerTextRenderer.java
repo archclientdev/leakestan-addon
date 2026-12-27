@@ -2217,14 +2217,10 @@ lbl81:
     }
 
     public static /* synthetic */ int[] helper4() {
-        if ((opaqueSeed10 ^ opaqueSeed10) != 0) {
-        }
         return flowTable1;
     }
 
     public static /* synthetic */ String helper5() {
-        if ((opaqueSeed10 ^ opaqueSeed10) != 0) {
-        }
         return state9;
     }
 
@@ -2279,8 +2275,6 @@ lbl81:
     }
 
     public static /* synthetic */ void helper6(int[] nArray) {
-        if ((opaqueSeed10 ^ opaqueSeed10) != 0) {
-        }
         flowTable1 = nArray;
     }
 
@@ -2824,8 +2818,6 @@ lbl139:
     }
 
     public static /* synthetic */ ThreadLocal helper8() {
-        if ((opaqueSeed10 ^ opaqueSeed10) != 0) {
-        }
         return threadState8;
     }
 

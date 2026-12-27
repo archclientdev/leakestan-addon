@@ -442,33 +442,6 @@ lbl186:
         moduleHelper014.state3 = n;
     }
 
-    private static /* synthetic */ CallSite helper4(MethodHandles.Lookup lookup, String string, MethodType methodType) {
-        int n;
-        if ((opaqueSeed6 & 0) != 0) {
-        }
-        char[] cArray = "\u0000\u0019Inconsistent flow at 9920\u0000\u001aInconsistent flow at 37090\u0000\u001aInconsistent flow at 58293\u0000\u001aInconsistent flow at 54559\u0000\u001aInconsistent flow at 51970".toCharArray();
-        int n2 = cArray.length;
-        String[] stringArray = new String[-1588730353 + opaqueSeed6 ^ opaqueSeed5];
-        int n3 = -1588730348 + opaqueSeed6 ^ opaqueSeed5;
-        for (int i = -1588730348 + opaqueSeed6 ^ opaqueSeed5; i < n2; i += n) {
-            char c = cArray[i++];
-            char c2 = cArray[i++];
-            n = c << (-1588730364 + opaqueSeed6 ^ opaqueSeed5) | c2;
-            char[] cArray2 = new char[n];
-            for (int j = -1588730348 + opaqueSeed6 ^ opaqueSeed5; j < n; ++j) {
-                cArray2[j] = cArray[i + j];
-            }
-            stringArray[n3++] = new String(cArray2);
-            Arrays.fill(cArray2, (char)(-1588730348 + opaqueSeed6 ^ opaqueSeed5));
-            if ((opaqueSeed5 | 1) != 0) continue;
-            throw null;
-        }
-        if ((opaqueSeed5 | 1) == 0) {
-        }
-        Arrays.fill(cArray, (char)(-1588730348 + opaqueSeed6 ^ opaqueSeed5));
-        MethodHandle methodHandle = MethodHandles.constant(String[].class, stringArray);
-        return new ConstantCallSite(methodHandle);
-    }
 
     /*
      * Unable to fully structure code

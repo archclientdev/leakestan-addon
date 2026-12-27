@@ -47,16 +47,12 @@ public final class GeodeAnalyzer {
     }
 
     public static /* synthetic */ Object helper1(int n, Object object, Object[] objectArray, int n2) {
-        if ((opaqueSeed2 ^ opaqueSeed2) != 0) {
-        }
         switch (n ^ n2 * (flowTable1[-1659762178 + opaqueSeed3 ^ opaqueSeed2] ^ (-1287266109 + opaqueSeed3 ^ opaqueSeed2))) {
             case -2060799185: {
                 PocketAnalyzer.P(objectArray);
                 return null;
             }
             case -2022403305: {
-                if ((opaqueSeed2 ^ opaqueSeed2) != 0) {
-                }
                 PocketAnalyzer.p(objectArray);
                 return null;
             }
@@ -936,35 +932,6 @@ lbl208:
         throw null;
     }
 
-    private static /* synthetic */ CallSite helper4(MethodHandles.Lookup lookup, String string, MethodType methodType) {
-        int n;
-        if ((opaqueSeed2 | 1) == 0) {
-        }
-        char[] cArray = "\u0000\u0018Inconsistent flow at 322\u0000\u001aInconsistent flow at 65027\u0000\u0019Inconsistent flow at 4072".toCharArray();
-        int n2 = cArray.length;
-        String[] stringArray = new String[-1659762181 + opaqueSeed3 ^ opaqueSeed2];
-        int n3 = -1659762178 + opaqueSeed3 ^ opaqueSeed2;
-        for (int i = -1659762178 + opaqueSeed3 ^ opaqueSeed2; i < n2; i += n) {
-            char c = cArray[i++];
-            char c2 = cArray[i++];
-            n = c << (-1659762194 + opaqueSeed3 ^ opaqueSeed2) | c2;
-            char[] cArray2 = new char[n];
-            for (int j = -1659762178 + opaqueSeed3 ^ opaqueSeed2; j < n; ++j) {
-                cArray2[j] = cArray[i + j];
-                if ((opaqueSeed2 | 1) != 0) continue;
-                throw null;
-            }
-            if ((opaqueSeed2 | 1) == 0) {
-            }
-            stringArray[n3++] = new String(cArray2);
-            Arrays.fill(cArray2, (char)(-1659762178 + opaqueSeed3 ^ opaqueSeed2));
-            if ((opaqueSeed2 | 1) != 0) continue;
-            throw null;
-        }
-        Arrays.fill(cArray, (char)(-1659762178 + opaqueSeed3 ^ opaqueSeed2));
-        MethodHandle methodHandle = MethodHandles.constant(String[].class, stringArray);
-        return new ConstantCallSite(methodHandle);
-    }
 
     /*
      * Unable to fully structure code

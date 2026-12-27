@@ -7689,8 +7689,6 @@ lbl1075:
      * Enabled aggressive block sorting
      */
     public static /* synthetic */ void lambda$orderByAngle$0(Object[] objectArray) {
-        if ((opaqueSeed14 ^ opaqueSeed14) != 0) {
-        }
         Object[] objectArray2 = objectArray;
         double d = (Double)objectArray2[1359112440 + opaqueSeed15 ^ opaqueSeed14];
         double d2 = (Double)objectArray2[1359112439 + opaqueSeed15 ^ opaqueSeed14];
@@ -7713,8 +7711,6 @@ lbl1075:
             throw null;
         }
         double d4 = d3 + 0.5 - d;
-        if ((opaqueSeed14 ^ opaqueSeed14) != 0) {
-        }
         if ((opaqueSeed14 | 1) == 0) {
             throw null;
         }
@@ -8481,35 +8477,6 @@ lbl361:
         return (Double)((Object[])SusScoreRenderer.helper5(-75285382 + opaqueSeed15 ^ opaqueSeed14, null, null, -941495012 + opaqueSeed15 ^ opaqueSeed14))[-2006833627 + opaqueSeed15 ^ opaqueSeed14 ^ (-533849778 + opaqueSeed15 ^ opaqueSeed14) ^ (-1722919823 + opaqueSeed15 ^ opaqueSeed14)];
     }
 
-    private static /* synthetic */ CallSite helper4(MethodHandles.Lookup lookup, String string, MethodType methodType) {
-        if ((opaqueSeed14 | 1) == 0) {
-        }
-        char[] cArray = "\u0000\u001aInconsistent flow at 39953\u0000\u0019Inconsistent flow at 1939\u0000\u001aInconsistent flow at 24234\u0000\u001aInconsistent flow at 41221\u0000\u001aInconsistent flow at 26875\u0000\u001aInconsistent flow at 52905\u0000\u001aInconsistent flow at 21794\u0000\u0019Inconsistent flow at 5389\u0000\u0019Inconsistent flow at 5301\u0000\u001aInconsistent flow at 26815\u0000\u001aInconsistent flow at 51102\u0000\u0019Inconsistent flow at 6090\u0000\u001aInconsistent flow at 45439\u0000\u001aInconsistent flow at 46779\u0000\u001aInconsistent flow at 43074\u0000\u001aInconsistent flow at 33742\u0000\u0019Inconsistent flow at 8041\u0000\u001aInconsistent flow at 55021\u0000\u001aInconsistent flow at 32019\u0000\u001aInconsistent flow at 15349\u0000\u001aInconsistent flow at 32128\u0000\u001aInconsistent flow at 24078\u0000\u001aInconsistent flow at 58276\u0000\u0019Inconsistent flow at 1290\u0000\u0019Inconsistent flow at 6237\u0000\u001aInconsistent flow at 23657\u0000\u001aInconsistent flow at 31418\u0000\u001aInconsistent flow at 31170\u0000\u001aInconsistent flow at 14107\u0000\u001aInconsistent flow at 47733\u0000\u001aInconsistent flow at 54145\u0000\u0019Inconsistent flow at 3447\u0000\u0019Inconsistent flow at 9377\u0000\u001aInconsistent flow at 38732\u0000\u0019Inconsistent flow at 4875\u0000\u001aInconsistent flow at 65421\u0000\u0019Inconsistent flow at 4334\u0000\u0018Inconsistent flow at 979\u0000\u001aInconsistent flow at 21913\u0000\u0019Inconsistent flow at 1458\u0000\u001aInconsistent flow at 24833\u0000\u001aInconsistent flow at 52311\u0000\u001aInconsistent flow at 40177\u0000\u001aInconsistent flow at 64699\u0000\u0019Inconsistent flow at 4510\u0000\u001aInconsistent flow at 59846\u0000\u001aInconsistent flow at 25962\u0000\u001aInconsistent flow at 41700\u0000\u001aInconsistent flow at 31939\u0000\u001aInconsistent flow at 64142\u0000\u001aInconsistent flow at 25862\u0000\u001aInconsistent flow at 35196\u0000\u001aInconsistent flow at 36769\u0000\u001aInconsistent flow at 59241\u0000\u001aInconsistent flow at 33518\u0000\u001aInconsistent flow at 18083\u0000\u001aInconsistent flow at 35899\u0000\u001aInconsistent flow at 48457\u0000\u001aInconsistent flow at 41867\u0000\u0019Inconsistent flow at 6681\u0000\u001aInconsistent flow at 50210\u0000\u001aInconsistent flow at 25737\u0000\u001aInconsistent flow at 30440\u0000\u0019Inconsistent flow at 6582\u0000\u001aInconsistent flow at 43973\u0000\u001aInconsistent flow at 60215\u0000\u001aInconsistent flow at 19586\u0000\u001aInconsistent flow at 63624\u0000\u001aInconsistent flow at 37130\u0000\u001aInconsistent flow at 48051\u0000\u001aInconsistent flow at 11261\u0000\u001aInconsistent flow at 16068\u0000\u001aInconsistent flow at 37523\u0000\u001aInconsistent flow at 59180\u0000\u001aInconsistent flow at 11748\u0000\u001aInconsistent flow at 21053\u0000\u001aInconsistent flow at 41001\u0000\u001aInconsistent flow at 48616\u0000\u001aInconsistent flow at 34715\u0000\u001aInconsistent flow at 48256\u0000\u001aInconsistent flow at 39092\u0000\u001aInconsistent flow at 49110\u0000\u001aInconsistent flow at 13346\u0000\u001aInconsistent flow at 19777\u0000\u001aInconsistent flow at 62897\u0000\u001aInconsistent flow at 52596\u0000\u001aInconsistent flow at 61197\u0000\u001aInconsistent flow at 17047\u0000\u001aInconsistent flow at 20044\u0000\u001aInconsistent flow at 35724\u0000\u001aInconsistent flow at 32426\u0000\u001aInconsistent flow at 34117\u0000\u0018Inconsistent flow at 235\u0000\u001aInconsistent flow at 63791\u0000\u001aInconsistent flow at 22085\u0000\u001aInconsistent flow at 30702\u0000\u001aInconsistent flow at 15141\u0000\u0018Inconsistent flow at 297\u0000\u001aInconsistent flow at 44539\u0000\u0019Inconsistent flow at 8583\u0000\u001aInconsistent flow at 49933\u0000\u001aInconsistent flow at 62657\u0000\u001aInconsistent flow at 31682\u0000\u001aInconsistent flow at 43455\u0000\u001aInconsistent flow at 36868\u0000\u001aInconsistent flow at 42448\u0000\u001aInconsistent flow at 54087\u0000\u001aInconsistent flow at 51532\u0000\u001aInconsistent flow at 63939\u0000\u001aInconsistent flow at 34318\u0000\u0019Inconsistent flow at 7184\u0000\u0019Inconsistent flow at 8410\u0000\u001aInconsistent flow at 18007\u0000\u001aInconsistent flow at 12562\u0000\u0019Inconsistent flow at 4472\u0000\u001aInconsistent flow at 60878\u0000\u001aInconsistent flow at 48286\u0000\u0019Inconsistent flow at 9367\u0000\u001aInconsistent flow at 12070\u0000\u0019Inconsistent flow at 5305\u0000\u001aInconsistent flow at 60329\u0000\u001aInconsistent flow at 44479\u0000\u001aInconsistent flow at 18550\u0000\u001aInconsistent flow at 56593\u0000\u001aInconsistent flow at 43402\u0000\u001aInconsistent flow at 35108\u0000\u0019Inconsistent flow at 4355\u0000\u001aInconsistent flow at 47606\u0000\u001aInconsistent flow at 60618\u0000\u0019Inconsistent flow at 1621\u0000\u001aInconsistent flow at 26284\u0000\u001aInconsistent flow at 22020\u0000\u001aInconsistent flow at 23030\u0000\u001aInconsistent flow at 30380\u0000\u0019Inconsistent flow at 9368\u0000\u001aInconsistent flow at 30111\u0000\u001aInconsistent flow at 52949\u0000\u001aInconsistent flow at 44820\u0000\u001aInconsistent flow at 61258\u0000\u001aInconsistent flow at 38037\u0000\u0019Inconsistent flow at 8562\u0000\u001aInconsistent flow at 49815\u0000\u001aInconsistent flow at 49492\u0000\u001aInconsistent flow at 11704\u0000\u001aInconsistent flow at 29462\u0000\u001aInconsistent flow at 36875\u0000\u001aInconsistent flow at 63734\u0000\u001aInconsistent flow at 36092\u0000\u001aInconsistent flow at 50240\u0000\u001aInconsistent flow at 36556\u0000\u001aInconsistent flow at 48829\u0000\u0019Inconsistent flow at 7416\u0000\u001aInconsistent flow at 14603\u0000\u001aInconsistent flow at 46379\u0000\u001aInconsistent flow at 65023\u0000\u0019Inconsistent flow at 6457\u0000\u001aInconsistent flow at 57096\u0000\u001aInconsistent flow at 57210\u0000\u0018Inconsistent flow at 633\u0000\u001aInconsistent flow at 57582\u0000\u0019Inconsistent flow at 8133\u0000\u001aInconsistent flow at 61099\u0000\u001aInconsistent flow at 44426\u0000\u001aInconsistent flow at 51310\u0000\u001aInconsistent flow at 56596\u0000\u001aInconsistent flow at 61245\u0000\u0019Inconsistent flow at 6301\u0000\u001aInconsistent flow at 35831\u0000\u0019Inconsistent flow at 1520\u0000\u001aInconsistent flow at 21601\u0000\u0019Inconsistent flow at 3648\u0000\u001aInconsistent flow at 30683\u0000\u001aInconsistent flow at 51470\u0000\u001aInconsistent flow at 16060\u0000\u001aInconsistent flow at 22645".toCharArray();
-        int n = cArray.length;
-        int n2 = 1359112440 + opaqueSeed15 ^ opaqueSeed14;
-        String[] stringArray = new String[1359112353 + opaqueSeed15 ^ opaqueSeed14];
-        int n3 = 1359112440 + opaqueSeed15 ^ opaqueSeed14;
-        while (true) {
-            if ((opaqueSeed14 ^ opaqueSeed14) != 0) {
-            }
-            if (n2 >= n) break;
-            char c = cArray[n2++];
-            char c2 = cArray[n2++];
-            int n4 = c << (1359112456 + opaqueSeed15 ^ opaqueSeed14) | c2;
-            char[] cArray2 = new char[n4];
-            for (int i = 0; i < n4; ++i) {
-                cArray2[i] = cArray[n2 + i];
-                if ((opaqueSeed14 | 1) != 0) continue;
-                throw null;
-            }
-            stringArray[n3++] = new String(cArray2);
-            Arrays.fill(cArray2, (char)(1359112440 + opaqueSeed15 ^ opaqueSeed14));
-            n2 += n4;
-        }
-        Arrays.fill(cArray, (char)(1359112440 + opaqueSeed15 ^ opaqueSeed14));
-        MethodHandle methodHandle = MethodHandles.constant(String[].class, stringArray);
-        return new ConstantCallSite(methodHandle);
-    }
 
     /*
      * Unable to fully structure code
@@ -22030,8 +21997,6 @@ lbl557:
     }
 
     private static /* synthetic */ List helper9(Long l) {
-        if ((opaqueSeed14 ^ opaqueSeed14) != 0) {
-        }
         Long l2 = l;
         Object[] objectArray = new Object[1359112439 + opaqueSeed15 ^ opaqueSeed14];
         objectArray[1359112440 + MarkerScreenRenderer.opaqueSeed15 ^ MarkerScreenRenderer.opaqueSeed14] = l2;

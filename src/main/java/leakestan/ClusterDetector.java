@@ -41,8 +41,6 @@ public class ClusterDetector {
     private static /* synthetic */ String[] stringPool8;
 
     public static /* synthetic */ void helper1(ClusterDetector clusterDetector, double d) {
-        if ((opaqueSeed13 ^ opaqueSeed13) != 0) {
-        }
         clusterDetector.state7 = d;
     }
 
@@ -72,8 +70,6 @@ public class ClusterDetector {
     }
 
     public static /* synthetic */ void helper3(ClusterDetector clusterDetector, double d) {
-        if ((opaqueSeed13 ^ opaqueSeed13) != 0) {
-        }
         clusterDetector.state4 = d;
     }
 
@@ -439,40 +435,6 @@ lbl228:
         throw null;
     }
 
-    private static /* synthetic */ CallSite helper4(MethodHandles.Lookup lookup, String string, MethodType methodType) {
-        int n;
-        if ((opaqueSeed14 & 0) != 0) {
-        }
-        char[] cArray = "\u0000\u0019Inconsistent flow at 3204\u0000\u0019Inconsistent flow at 9283\u0000\u001aInconsistent flow at 20281\u0000\u001aInconsistent flow at 25552\u0000\u001aInconsistent flow at 60758".toCharArray();
-        int n2 = cArray.length;
-        String[] stringArray = new String[-500969077 + opaqueSeed14 ^ opaqueSeed13];
-        int n3 = -500969080 + opaqueSeed14 ^ opaqueSeed13;
-        for (int i = -500969080 + opaqueSeed14 ^ opaqueSeed13; i < n2; i += n) {
-            char[] cArray2;
-            block4: {
-                char c = cArray[i++];
-                char c2 = cArray[i++];
-                n = c << (-500969096 + opaqueSeed14 ^ opaqueSeed13) | c2;
-                cArray2 = new char[n];
-                int n4 = -500969080 + opaqueSeed14 ^ opaqueSeed13;
-                do {
-                    if ((opaqueSeed13 | 1) == 0) {
-                    }
-                    if (n4 >= n) break block4;
-                    cArray2[n4] = cArray[i + n4];
-                    ++n4;
-                } while ((opaqueSeed13 | 1) != 0);
-                throw null;
-            }
-            stringArray[n3++] = new String(cArray2);
-            Arrays.fill(cArray2, (char)(-500969080 + opaqueSeed14 ^ opaqueSeed13));
-            if ((opaqueSeed13 | 1) != 0) continue;
-            throw null;
-        }
-        Arrays.fill(cArray, (char)(-500969080 + opaqueSeed14 ^ opaqueSeed13));
-        MethodHandle methodHandle = MethodHandles.constant(String[].class, stringArray);
-        return new ConstantCallSite(methodHandle);
-    }
 
     /*
      * Unable to fully structure code
@@ -976,8 +938,6 @@ lbl154:
     }
 
     public static /* synthetic */ void helper13(ClusterDetector clusterDetector, double d) {
-        if ((opaqueSeed13 ^ opaqueSeed13) != 0) {
-        }
         clusterDetector.state5 = d;
     }
 
@@ -994,8 +954,6 @@ lbl154:
     }
 
     public static /* synthetic */ double helper16(ClusterDetector clusterDetector) {
-        if ((opaqueSeed13 ^ opaqueSeed13) != 0) {
-        }
         return clusterDetector.state1;
     }
 
@@ -1006,8 +964,6 @@ lbl154:
     }
 
     public static /* synthetic */ double helper18(ClusterDetector clusterDetector) {
-        if ((opaqueSeed13 ^ opaqueSeed13) != 0) {
-        }
         return clusterDetector.state11;
     }
 
@@ -1021,8 +977,6 @@ lbl154:
     }
 
     public static /* synthetic */ double helper19(ClusterDetector clusterDetector) {
-        if ((opaqueSeed13 ^ opaqueSeed13) != 0) {
-        }
         return clusterDetector.state6;
     }
 
@@ -1391,8 +1345,6 @@ lbl162:
     }
 
     public static /* synthetic */ void helper24(ClusterDetector clusterDetector, double d) {
-        if ((opaqueSeed13 ^ opaqueSeed13) != 0) {
-        }
         clusterDetector.state12 = d;
     }
 

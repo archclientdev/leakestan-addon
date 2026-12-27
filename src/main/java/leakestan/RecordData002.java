@@ -2623,8 +2623,6 @@ lbl300:
 
     @Override
     public boolean equals(Object object) {
-        if ((opaqueSeed8 ^ opaqueSeed8) != 0) {
-        }
         if ((opaqueSeed8 | 1) == 0) {
             throw null;
         }

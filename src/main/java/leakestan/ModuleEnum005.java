@@ -550,8 +550,6 @@ lbl147:
     }
 
     public String toString() {
-        if ((opaqueSeed6 ^ opaqueSeed6) != 0) {
-        }
         if ((opaqueSeed6 | 1) == 0) {
             throw null;
         }
@@ -660,8 +658,6 @@ lbl50:
     }
 
     public static /* synthetic */ ModuleEnum005 helper3() {
-        if ((opaqueSeed6 ^ opaqueSeed6) != 0) {
-        }
         return state2;
     }
 
@@ -1412,33 +1408,6 @@ lbl79:
         throw null;
     }
 
-    private static /* synthetic */ CallSite helper7(MethodHandles.Lookup lookup, String string, MethodType methodType) {
-        if ((opaqueSeed6 ^ opaqueSeed6) != 0) {
-        }
-        char[] cArray = "\u0000\u0019Inconsistent flow at 4939\u0000\u001aInconsistent flow at 58627\u0000\u001aInconsistent flow at 20379\u0000\u001aInconsistent flow at 53342\u0000\u001aInconsistent flow at 26926\u0000\u001aInconsistent flow at 17504\u0000\u001aInconsistent flow at 13544\u0000\u001aInconsistent flow at 60195\u0000\u0019Inconsistent flow at 4342".toCharArray();
-        int n = cArray.length;
-        int n2 = 1094727292 + opaqueSeed7 ^ opaqueSeed6;
-        String[] stringArray = new String[1094727283 + opaqueSeed7 ^ opaqueSeed6];
-        int n3 = 1094727292 + opaqueSeed7 ^ opaqueSeed6;
-        while (true) {
-            if ((opaqueSeed6 ^ opaqueSeed6) != 0) {
-            }
-            if (n2 >= n) break;
-            char c = cArray[n2++];
-            char c2 = cArray[n2++];
-            int n4 = c << (1094727276 + opaqueSeed7 ^ opaqueSeed6) | c2;
-            char[] cArray2 = new char[n4];
-            for (int i = 1094727292 + opaqueSeed7 ^ opaqueSeed6; i < n4; ++i) {
-                cArray2[i] = cArray[n2 + i];
-            }
-            stringArray[n3++] = new String(cArray2);
-            Arrays.fill(cArray2, (char)(1094727292 + opaqueSeed7 ^ opaqueSeed6));
-            n2 += n4;
-        }
-        Arrays.fill(cArray, (char)(1094727292 + opaqueSeed7 ^ opaqueSeed6));
-        MethodHandle methodHandle = MethodHandles.constant(String[].class, stringArray);
-        return new ConstantCallSite(methodHandle);
-    }
 
     /*
      * WARNING - Possible parameter corruption

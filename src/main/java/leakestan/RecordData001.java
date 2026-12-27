@@ -1376,8 +1376,6 @@ lbl568:
     }
 
     public static /* synthetic */ Object[] helper1() {
-        if ((opaqueSeed12 ^ opaqueSeed12) != 0) {
-        }
         return state9;
     }
 
@@ -2158,15 +2156,11 @@ lbl26:
     }
 
     public static /* synthetic */ boolean helper5(RecordData001 recordData001) {
-        if ((opaqueSeed12 ^ opaqueSeed12) != 0) {
-        }
         return recordData001.state7;
     }
 
     @Override
     public boolean equals(Object object) {
-        if ((opaqueSeed12 ^ opaqueSeed12) != 0) {
-        }
         if ((opaqueSeed12 | 1) == 0) {
             throw null;
         }
@@ -2185,8 +2179,6 @@ lbl26:
      */
     @Override
     public int hashCode() {
-        if ((opaqueSeed12 ^ opaqueSeed12) != 0) {
-        }
         if ((opaqueSeed12 | 1) == 0) {
             throw null;
         }
@@ -2565,8 +2557,6 @@ lbl60:
     }
 
     public static /* synthetic */ ThreadLocal helper8() {
-        if ((opaqueSeed12 ^ opaqueSeed12) != 0) {
-        }
         return threadState5;
     }
 
@@ -2802,31 +2792,6 @@ lbl53:
         throw null;
     }
 
-    private static /* synthetic */ CallSite helper11(MethodHandles.Lookup lookup, String string, MethodType methodType) {
-        int n;
-        if ((opaqueSeed12 ^ opaqueSeed12) != 0) {
-        }
-        char[] cArray = "\u0000\u001aInconsistent flow at 54545\u0000\u001aInconsistent flow at 48576\u0000\u001aInconsistent flow at 34917\u0000\u001aInconsistent flow at 19479\u0000\u0019Inconsistent flow at 8016\u0000\u001aInconsistent flow at 26987\u0000\u001aInconsistent flow at 64586".toCharArray();
-        int n2 = cArray.length;
-        String[] stringArray = new String[1206571047 + opaqueSeed13 ^ opaqueSeed12];
-        int n3 = 0;
-        for (int i = 1206571042 + opaqueSeed13 ^ opaqueSeed12; i < n2; i += n) {
-            char c = cArray[i++];
-            char c2 = cArray[i++];
-            n = c << (1206571058 + opaqueSeed13 ^ opaqueSeed12) | c2;
-            char[] cArray2 = new char[n];
-            for (int j = 0; j < n; ++j) {
-                cArray2[j] = cArray[i + j];
-            }
-            stringArray[n3++] = new String(cArray2);
-            Arrays.fill(cArray2, (char)(1206571042 + opaqueSeed13 ^ opaqueSeed12));
-            if ((opaqueSeed12 | 1) != 0) continue;
-            throw null;
-        }
-        Arrays.fill(cArray, (char)(1206571042 + opaqueSeed13 ^ opaqueSeed12));
-        MethodHandle methodHandle = MethodHandles.constant(String[].class, stringArray);
-        return new ConstantCallSite(methodHandle);
-    }
 
     /*
      * Unable to fully structure code

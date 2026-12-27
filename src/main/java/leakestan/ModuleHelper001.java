@@ -49,8 +49,6 @@ public class ModuleHelper001 {
     }
 
     public static /* synthetic */ TextOverlayModule helper1(ModuleHelper001 moduleHelper001) {
-        if ((opaqueSeed5 ^ opaqueSeed5) != 0) {
-        }
         return moduleHelper001.state3;
     }
 
@@ -167,41 +165,8 @@ lbl23:
         throw null;
     }
 
-    private static /* synthetic */ CallSite helper3(MethodHandles.Lookup lookup, String string, MethodType methodType) {
-        int n;
-        if ((opaqueSeed6 & 0) != 0) {
-        }
-        char[] cArray = "\u0000\u0019Inconsistent flow at 9554\u0000\u001aInconsistent flow at 34524\u0000\u001aInconsistent flow at 52392\u0000\u001aInconsistent flow at 15395\u0000\u0019Inconsistent flow at 3696\u0000\u001aInconsistent flow at 46402\u0000\u001aInconsistent flow at 33977\u0000\u001aInconsistent flow at 50630\u0000\u001aInconsistent flow at 63538\u0000\u001aInconsistent flow at 54965\u0000\u001aInconsistent flow at 34889\u0000\u001aInconsistent flow at 14284\u0000\u001aInconsistent flow at 25323\u0000\u001aInconsistent flow at 25073\u0000\u001aInconsistent flow at 22751\u0000\u001aInconsistent flow at 44569\u0000\u001aInconsistent flow at 29937\u0000\u001aInconsistent flow at 28030\u0000\u0019Inconsistent flow at 5949".toCharArray();
-        int n2 = cArray.length;
-        String[] stringArray = new String[-2060379959 + opaqueSeed6 ^ opaqueSeed5];
-        int n3 = -2060379972 + opaqueSeed6 ^ opaqueSeed5;
-        for (int i = -2060379972 + opaqueSeed6 ^ opaqueSeed5; i < n2; i += n) {
-            char c = cArray[i++];
-            char c2 = cArray[i++];
-            n = c << (-2060379956 + opaqueSeed6 ^ opaqueSeed5) | c2;
-            char[] cArray2 = new char[n];
-            for (int j = -2060379972 + opaqueSeed6 ^ opaqueSeed5; j < n; ++j) {
-                cArray2[j] = cArray[i + j];
-                if ((opaqueSeed5 | 1) != 0) continue;
-                throw null;
-            }
-            if ((opaqueSeed5 | 1) == 0) {
-            }
-            stringArray[n3++] = new String(cArray2);
-            Arrays.fill(cArray2, (char)(-2060379972 + opaqueSeed6 ^ opaqueSeed5));
-            if ((opaqueSeed5 | 1) != 0) continue;
-            throw null;
-        }
-        if ((opaqueSeed6 & 0) != 0) {
-        }
-        Arrays.fill(cArray, (char)(-2060379972 + opaqueSeed6 ^ opaqueSeed5));
-        MethodHandle methodHandle = MethodHandles.constant(String[].class, stringArray);
-        return new ConstantCallSite(methodHandle);
-    }
 
     public static /* synthetic */ ThreadLocal helper4() {
-        if ((opaqueSeed5 ^ opaqueSeed5) != 0) {
-        }
         return threadState1;
     }
 

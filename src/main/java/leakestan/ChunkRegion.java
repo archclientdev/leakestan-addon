@@ -56,8 +56,6 @@ public class ChunkRegion {
     }
 
     public static /* synthetic */ Object[] helper1() {
-        if ((opaqueSeed6 ^ opaqueSeed6) != 0) {
-        }
         return state2;
     }
 
@@ -89,29 +87,6 @@ public class ChunkRegion {
         return threadState4;
     }
 
-    private static /* synthetic */ CallSite helper3(MethodHandles.Lookup lookup, String string, MethodType methodType) {
-        int n;
-        if ((opaqueSeed6 ^ opaqueSeed6) != 0) {
-        }
-        char[] cArray = "\u0000\u001aInconsistent flow at 56228\u0000\u001aInconsistent flow at 28791\u0000\u001aInconsistent flow at 34353\u0000\u001aInconsistent flow at 59367\u0000\u001aInconsistent flow at 36244".toCharArray();
-        int n2 = cArray.length;
-        String[] stringArray = new String[-1850531993 + opaqueSeed7 ^ opaqueSeed6];
-        int n3 = -1850531988 + opaqueSeed7 ^ opaqueSeed6;
-        for (int i = -1850531988 + opaqueSeed7 ^ opaqueSeed6; i < n2; i += n) {
-            char c = cArray[i++];
-            char c2 = cArray[i++];
-            n = c << (-1850531972 + opaqueSeed7 ^ opaqueSeed6) | c2;
-            char[] cArray2 = new char[n];
-            for (int j = -1850531988 + opaqueSeed7 ^ opaqueSeed6; j < n; ++j) {
-                cArray2[j] = cArray[i + j];
-            }
-            stringArray[n3++] = new String(cArray2);
-            Arrays.fill(cArray2, (char)(-1850531988 + opaqueSeed7 ^ opaqueSeed6));
-        }
-        Arrays.fill(cArray, (char)(-1850531988 + opaqueSeed7 ^ opaqueSeed6));
-        MethodHandle methodHandle = MethodHandles.constant(String[].class, stringArray);
-        return new ConstantCallSite(methodHandle);
-    }
 
     /*
      * Enabled aggressive block sorting

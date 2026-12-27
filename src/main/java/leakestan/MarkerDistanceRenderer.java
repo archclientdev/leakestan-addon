@@ -131,8 +131,6 @@ lbl52:
      */
     @Override
     public String toString() {
-        if ((opaqueSeed8 ^ opaqueSeed8) != 0) {
-        }
         if ((opaqueSeed8 | 1) == 0) {
             throw null;
         }
@@ -141,8 +139,6 @@ lbl52:
         }
         if ((opaqueSeed8 | 1) == 0) {
             throw null;
-        }
-        if ((opaqueSeed8 ^ opaqueSeed8) != 0) {
         }
         return ObjectMethods.bootstrap("toString", new MethodHandle[]{MarkerDistanceRenderer.class, "s;m;d;l", "v1", "v2", "v3", "v4"}, this);
     }
@@ -151,8 +147,6 @@ lbl52:
         String[] stringArray;
         char[] cArray;
         block5: {
-            if ((opaqueSeed8 ^ opaqueSeed8) != 0) {
-            }
             cArray = "\u0000\u001aInconsistent flow at 26642".toCharArray();
             int n = cArray.length;
             int n2 = -1093490358 + opaqueSeed9 ^ opaqueSeed8;
@@ -761,8 +755,6 @@ lbl27:
         }
         if ((opaqueSeed8 | 1) == 0) {
             throw null;
-        }
-        if ((opaqueSeed8 ^ opaqueSeed8) != 0) {
         }
         if ((opaqueSeed8 | 1) == 0) {
             throw null;

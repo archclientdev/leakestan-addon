@@ -4058,8 +4058,6 @@ lbl1171:
     }
 
     public static /* synthetic */ Predicate helper1() {
-        if ((opaqueSeed11 ^ opaqueSeed11) != 0) {
-        }
         return state5;
     }
 
@@ -9061,40 +9059,6 @@ lbl540:
         throw null;
     }
 
-    private static /* synthetic */ CallSite helper6(MethodHandles.Lookup lookup, String string, MethodType methodType) {
-        int n;
-        if ((opaqueSeed11 | 1) == 0) {
-        }
-        char[] cArray = "\u0000\u001aInconsistent flow at 26302\u0000\u001aInconsistent flow at 19661\u0000\u001aInconsistent flow at 35285\u0000\u001aInconsistent flow at 30152\u0000\u001aInconsistent flow at 26979\u0000\u001aInconsistent flow at 37221\u0000\u001aInconsistent flow at 44511\u0000\u001aInconsistent flow at 17193\u0000\u0019Inconsistent flow at 4940\u0000\u0019Inconsistent flow at 1204\u0000\u001aInconsistent flow at 14798\u0000\u001aInconsistent flow at 47779\u0000\u0019Inconsistent flow at 1304\u0000\u001aInconsistent flow at 26780\u0000\u0019Inconsistent flow at 2620\u0000\u0019Inconsistent flow at 7565\u0000\u001aInconsistent flow at 12120\u0000\u001aInconsistent flow at 49803\u0000\u001aInconsistent flow at 21880\u0000\u001aInconsistent flow at 56263\u0000\u001aInconsistent flow at 58790\u0000\u001aInconsistent flow at 15653\u0000\u001aInconsistent flow at 60230\u0000\u0019Inconsistent flow at 7638\u0000\u0019Inconsistent flow at 5097\u0000\u001aInconsistent flow at 27784\u0000\u001aInconsistent flow at 59475\u0000\u001aInconsistent flow at 12780\u0000\u001aInconsistent flow at 34399\u0000\u001aInconsistent flow at 21337\u0000\u001aInconsistent flow at 45734\u0000\u001aInconsistent flow at 19382\u0000\u001aInconsistent flow at 40615\u0000\u001aInconsistent flow at 38729\u0000\u001aInconsistent flow at 10474\u0000\u001aInconsistent flow at 27497\u0000\u001aInconsistent flow at 63872\u0000\u001aInconsistent flow at 42233\u0000\u001aInconsistent flow at 15367\u0000\u001aInconsistent flow at 17923\u0000\u001aInconsistent flow at 50605\u0000\u001aInconsistent flow at 25850\u0000\u001aInconsistent flow at 55501\u0000\u001aInconsistent flow at 10928\u0000\u001aInconsistent flow at 64052\u0000\u001aInconsistent flow at 63267\u0000\u001aInconsistent flow at 59567\u0000\u001aInconsistent flow at 64823\u0000\u001aInconsistent flow at 55544\u0000\u001aInconsistent flow at 53230\u0000\u001aInconsistent flow at 51087\u0000\u001aInconsistent flow at 28085\u0000\u0019Inconsistent flow at 5304\u0000\u001aInconsistent flow at 54522\u0000\u001aInconsistent flow at 57978\u0000\u001aInconsistent flow at 39100\u0000\u001aInconsistent flow at 19601\u0000\u001aInconsistent flow at 27283\u0000\u0019Inconsistent flow at 4436\u0000\u001aInconsistent flow at 20875\u0000\u001aInconsistent flow at 12888\u0000\u001aInconsistent flow at 29247\u0000\u0019Inconsistent flow at 6078\u0000\u001aInconsistent flow at 10569\u0000\u001aInconsistent flow at 40614\u0000\u0019Inconsistent flow at 3626\u0000\u001aInconsistent flow at 18068\u0000\u001aInconsistent flow at 55552\u0000\u0019Inconsistent flow at 2112\u0000\u001aInconsistent flow at 31601\u0000\u001aInconsistent flow at 64490\u0000\u0019Inconsistent flow at 7641".toCharArray();
-        int n2 = cArray.length;
-        String[] stringArray = new String[72];
-        int n3 = -1707504312 + opaqueSeed12 ^ opaqueSeed11;
-        for (int i = -1707504312 + opaqueSeed12 ^ opaqueSeed11; i < n2; i += n) {
-            char[] cArray2;
-            block5: {
-                char c = cArray[i++];
-                char c2 = cArray[i++];
-                n = c << (-1707504328 + opaqueSeed12 ^ opaqueSeed11) | c2;
-                cArray2 = new char[n];
-                int n4 = -1707504312 + opaqueSeed12 ^ opaqueSeed11;
-                do {
-                    if ((opaqueSeed11 ^ opaqueSeed11) != 0) {
-                    }
-                    if (n4 >= n) break block5;
-                    cArray2[n4] = cArray[i + n4];
-                    ++n4;
-                } while ((opaqueSeed11 | 1) != 0);
-                throw null;
-            }
-            if ((opaqueSeed11 ^ opaqueSeed11) != 0) {
-            }
-            stringArray[n3++] = new String(cArray2);
-            Arrays.fill(cArray2, (char)(-1707504312 + opaqueSeed12 ^ opaqueSeed11));
-        }
-        Arrays.fill(cArray, (char)(-1707504312 + opaqueSeed12 ^ opaqueSeed11));
-        MethodHandle methodHandle = MethodHandles.constant(String[].class, stringArray);
-        return new ConstantCallSite(methodHandle);
-    }
 
     /*
      * Unable to fully structure code
@@ -11417,8 +11381,6 @@ lbl133:
     }
 
     public static /* synthetic */ ThreadLocal helper10() {
-        if ((opaqueSeed11 ^ opaqueSeed11) != 0) {
-        }
         return threadState9;
     }
 
@@ -11475,8 +11437,6 @@ lbl26:
     }
 
     private static /* synthetic */ boolean helper12(class_2680 class_26802) {
-        if ((opaqueSeed11 ^ opaqueSeed11) != 0) {
-        }
         class_2680 class_26803 = class_26802;
         Object[] objectArray = new Object[1];
         objectArray[-1707504312 + PocketAnalyzer.opaqueSeed12 ^ PocketAnalyzer.opaqueSeed11] = class_26803;

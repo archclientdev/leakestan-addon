@@ -2246,15 +2246,11 @@ lbl42:
 
     @Override
     public boolean equals(Object object) {
-        if ((opaqueSeed9 ^ opaqueSeed9) != 0) {
-        }
         if ((opaqueSeed9 | 1) == 0) {
             throw null;
         }
         if ((opaqueSeed9 | 1) == 0) {
             throw null;
-        }
-        if ((opaqueSeed9 ^ opaqueSeed9) != 0) {
         }
         return (boolean)ObjectMethods.bootstrap("equals", new MethodHandle[]{ClusterRenderData.class, "r;o;i;g", "v1", "v2", "v3", "v4"}, this, object);
     }
@@ -2284,38 +2280,6 @@ lbl42:
         throw new IllegalStateException("Decompilation failed");
     }
 
-    private static /* synthetic */ CallSite helper7(MethodHandles.Lookup lookup, String string, MethodType methodType) {
-        int n;
-        if ((opaqueSeed9 | 1) == 0) {
-        }
-        char[] cArray = "\u0000\u0019Inconsistent flow at 7077\u0000\u001aInconsistent flow at 58478\u0000\u001aInconsistent flow at 24773\u0000\u001aInconsistent flow at 12477\u0000\u0019Inconsistent flow at 8356\u0000\u001aInconsistent flow at 56425".toCharArray();
-        int n2 = cArray.length;
-        String[] stringArray = new String[-1599184812 + opaqueSeed10 ^ opaqueSeed9];
-        int n3 = -1599184818 + opaqueSeed10 ^ opaqueSeed9;
-        for (int i = -1599184818 + opaqueSeed10 ^ opaqueSeed9; i < n2; i += n) {
-            char c = cArray[i++];
-            char c2 = cArray[i++];
-            n = c << (-1599184834 + opaqueSeed10 ^ opaqueSeed9) | c2;
-            char[] cArray2 = new char[n];
-            int n4 = -1599184818 + opaqueSeed10 ^ opaqueSeed9;
-            while (true) {
-                if ((opaqueSeed9 ^ opaqueSeed9) != 0) {
-                }
-                if (n4 >= n) break;
-                cArray2[n4] = cArray[i + n4];
-                ++n4;
-            }
-            if ((opaqueSeed10 & 0) != 0) {
-            }
-            stringArray[n3++] = new String(cArray2);
-            Arrays.fill(cArray2, (char)(-1599184818 + opaqueSeed10 ^ opaqueSeed9));
-            if ((opaqueSeed9 | 1) != 0) continue;
-            throw null;
-        }
-        Arrays.fill(cArray, (char)0);
-        MethodHandle methodHandle = MethodHandles.constant(String[].class, stringArray);
-        return new ConstantCallSite(methodHandle);
-    }
 
     public static /* synthetic */ double helper8(ClusterRenderData clusterRenderData) {
         if ((opaqueSeed10 & 0) != 0) {
@@ -2485,8 +2449,6 @@ lbl43:
     }
 
     public static /* synthetic */ Set helper10(ClusterRenderData clusterRenderData) {
-        if ((opaqueSeed9 ^ opaqueSeed9) != 0) {
-        }
         return clusterRenderData.state2;
     }
 

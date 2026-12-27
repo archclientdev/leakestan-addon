@@ -169,35 +169,6 @@ extends Module {
         return amethystEspModule.state29;
     }
 
-    private static /* synthetic */ CallSite helper3(MethodHandles.Lookup lookup, String string, MethodType methodType) {
-        int n;
-        if ((opaqueSeed33 & 0) != 0) {
-        }
-        char[] cArray = "\u0000\u001aInconsistent flow at 39761\u0000\u001aInconsistent flow at 11927\u0000\u001aInconsistent flow at 31580\u0000\u001aInconsistent flow at 35640\u0000\u001aInconsistent flow at 57129\u0000\u001aInconsistent flow at 23619\u0000\u001aInconsistent flow at 30547\u0000\u001aInconsistent flow at 22477\u0000\u001aInconsistent flow at 15832\u0000\u001aInconsistent flow at 37528\u0000\u001aInconsistent flow at 14255\u0000\u001aInconsistent flow at 50486\u0000\u001aInconsistent flow at 43889\u0000\u001aInconsistent flow at 46789\u0000\u001aInconsistent flow at 32973\u0000\u001aInconsistent flow at 54543\u0000\u001aInconsistent flow at 27615\u0000\u001aInconsistent flow at 40184\u0000\u0019Inconsistent flow at 1735\u0000\u001aInconsistent flow at 39497\u0000\u001aInconsistent flow at 52393\u0000\u001aInconsistent flow at 27234\u0000\u001aInconsistent flow at 54492\u0000\u001aInconsistent flow at 64663\u0000\u001aInconsistent flow at 11276\u0000\u001aInconsistent flow at 63076\u0000\u001aInconsistent flow at 24672\u0000\u001aInconsistent flow at 43075\u0000\u001aInconsistent flow at 30884\u0000\u001aInconsistent flow at 21752\u0000\u0019Inconsistent flow at 1094\u0000\u001aInconsistent flow at 19692\u0000\u0019Inconsistent flow at 5590\u0000\u001aInconsistent flow at 41207\u0000\u001aInconsistent flow at 16857\u0000\u001aInconsistent flow at 14118\u0000\u001aInconsistent flow at 59849\u0000\u001aInconsistent flow at 42419\u0000\u001aInconsistent flow at 14415\u0000\u001aInconsistent flow at 44841\u0000\u001aInconsistent flow at 10595\u0000\u001aInconsistent flow at 24545\u0000\u001aInconsistent flow at 21351\u0000\u001aInconsistent flow at 10896\u0000\u0019Inconsistent flow at 5966\u0000\u001aInconsistent flow at 28108".toCharArray();
-        int n2 = cArray.length;
-        String[] stringArray = new String[139217754 + opaqueSeed33 ^ opaqueSeed32];
-        int n3 = 139217800 + opaqueSeed33 ^ opaqueSeed32;
-        for (int i = 0; i < n2; i += n) {
-            char c = cArray[i++];
-            char c2 = cArray[i++];
-            n = c << (139217784 + opaqueSeed33 ^ opaqueSeed32) | c2;
-            char[] cArray2 = new char[n];
-            for (int j = 139217800 + opaqueSeed33 ^ opaqueSeed32; j < n; ++j) {
-                cArray2[j] = cArray[i + j];
-                if ((opaqueSeed32 | 1) != 0) continue;
-                throw null;
-            }
-            stringArray[n3++] = new String(cArray2);
-            Arrays.fill(cArray2, (char)(139217800 + opaqueSeed33 ^ opaqueSeed32));
-            if ((opaqueSeed32 | 1) != 0) continue;
-            throw null;
-        }
-        if ((opaqueSeed32 | 1) == 0) {
-        }
-        Arrays.fill(cArray, (char)(139217800 + opaqueSeed33 ^ opaqueSeed32));
-        MethodHandle methodHandle = MethodHandles.constant(String[].class, stringArray);
-        return new ConstantCallSite(methodHandle);
-    }
 
     /*
      * Exception decompiling
@@ -4239,8 +4210,6 @@ lbl358:
     }
 
     public static /* synthetic */ Set helper4(AmethystEspModule amethystEspModule) {
-        if ((opaqueSeed32 ^ opaqueSeed32) != 0) {
-        }
         return amethystEspModule.state21;
     }
 
@@ -4706,8 +4675,6 @@ lbl-1000:
     }
 
     public static /* synthetic */ AtomicBoolean helper5(AmethystEspModule amethystEspModule) {
-        if ((opaqueSeed32 ^ opaqueSeed32) != 0) {
-        }
         return amethystEspModule.state20;
     }
 
@@ -5863,14 +5830,10 @@ lbl322:
     }
 
     public static /* synthetic */ int helper8() {
-        if ((opaqueSeed32 ^ opaqueSeed32) != 0) {
-        }
         return state28;
     }
 
     public static /* synthetic */ Setting helper9(AmethystEspModule amethystEspModule) {
-        if ((opaqueSeed32 ^ opaqueSeed32) != 0) {
-        }
         return amethystEspModule.state30;
     }
 
@@ -5887,8 +5850,6 @@ lbl322:
     }
 
     public static /* synthetic */ LinkedBlockingQueue helper12(AmethystEspModule amethystEspModule) {
-        if ((opaqueSeed32 ^ opaqueSeed32) != 0) {
-        }
         return amethystEspModule.state25;
     }
 
@@ -7194,8 +7155,6 @@ lbl85:
     }
 
     public static /* synthetic */ AmethystEspModule helper16() {
-        if ((opaqueSeed32 ^ opaqueSeed32) != 0) {
-        }
         return state31;
     }
 
@@ -7364,12 +7323,8 @@ lbl80:
         if ((opaqueSeed32 | 1) == 0) {
             throw null;
         }
-        if ((opaqueSeed32 ^ opaqueSeed32) != 0) {
-        }
         if ((opaqueSeed32 | 1) == 0) {
             throw null;
-        }
-        if ((opaqueSeed32 ^ opaqueSeed32) != 0) {
         }
         if ((opaqueSeed32 | 1) == 0) {
             throw null;
@@ -7379,8 +7334,6 @@ lbl80:
             throw null;
         }
         this.state21.clear();
-        if ((opaqueSeed32 ^ opaqueSeed32) != 0) {
-        }
         this.state5.clear();
         if ((opaqueSeed32 | 1) == 0) {
             throw null;

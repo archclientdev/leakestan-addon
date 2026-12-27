@@ -234,8 +234,6 @@ extends Module {
     }
 
     public static /* synthetic */ void helper2(ClusterAnalyzerModule clusterAnalyzerModule, ExecutorService executorService) {
-        if ((opaqueSeed54 ^ opaqueSeed54) != 0) {
-        }
         clusterAnalyzerModule.state18 = executorService;
     }
 
@@ -252,8 +250,6 @@ extends Module {
     }
 
     public static /* synthetic */ LinkedBlockingQueue helper5(ClusterAnalyzerModule clusterAnalyzerModule) {
-        if ((opaqueSeed54 ^ opaqueSeed54) != 0) {
-        }
         return clusterAnalyzerModule.state15;
     }
 
@@ -445,20 +441,14 @@ lbl79:
     }
 
     public static /* synthetic */ int[][] helper6() {
-        if ((opaqueSeed54 ^ opaqueSeed54) != 0) {
-        }
         return state13;
     }
 
     public static /* synthetic */ Set helper7(ClusterAnalyzerModule clusterAnalyzerModule) {
-        if ((opaqueSeed54 ^ opaqueSeed54) != 0) {
-        }
         return clusterAnalyzerModule.state43;
     }
 
     public static /* synthetic */ Color helper8(ClusterAnalyzerModule clusterAnalyzerModule) {
-        if ((opaqueSeed54 ^ opaqueSeed54) != 0) {
-        }
         return clusterAnalyzerModule.state32;
     }
 
@@ -2343,8 +2333,6 @@ lbl239:
     }
 
     public static /* synthetic */ Color helper11(ClusterAnalyzerModule clusterAnalyzerModule) {
-        if ((opaqueSeed54 ^ opaqueSeed54) != 0) {
-        }
         return clusterAnalyzerModule.state35;
     }
 
@@ -9582,8 +9570,6 @@ lbl1963:
         if ((opaqueSeed54 | 1) == 0) {
             throw null;
         }
-        if ((opaqueSeed54 ^ opaqueSeed54) != 0) {
-        }
         if ((opaqueSeed54 | 1) == 0) {
             throw null;
         }
@@ -9609,8 +9595,6 @@ lbl1963:
         l = l * -3372029247567499371L + ((long)(944447221 + opaqueSeed55 ^ opaqueSeed54) & (0xE443FF3F5E763848L ^ opaqueSeed56)) + (long)(-874443092 + opaqueSeed55 ^ opaqueSeed54);
         if ((opaqueSeed54 | 1) == 0) {
             throw null;
-        }
-        if ((opaqueSeed54 ^ opaqueSeed54) != 0) {
         }
         l ^= l >>> (-874443105 + opaqueSeed55 ^ opaqueSeed54);
         if ((opaqueSeed54 | 1) == 0) {
@@ -12381,8 +12365,6 @@ lbl465:
         String[] stringArray;
         char[] cArray;
         block5: {
-            if ((opaqueSeed54 ^ opaqueSeed54) != 0) {
-            }
             cArray = "\u0000\u001aInconsistent flow at 18728\u0000\u001aInconsistent flow at 46752\u0000\u001aInconsistent flow at 36326\u0000\u001aInconsistent flow at 18843\u0000\u0019Inconsistent flow at 6776\u0000\u001aInconsistent flow at 46315\u0000\u0019Inconsistent flow at 7833\u0000\u001aInconsistent flow at 39526\u0000\u001aInconsistent flow at 32017\u0000\u001aInconsistent flow at 14094\u0000\u001aInconsistent flow at 28625\u0000\u001aInconsistent flow at 31623\u0000\u001aInconsistent flow at 48812\u0000\u001aInconsistent flow at 38201\u0000\u001aInconsistent flow at 56839\u0000\u001aInconsistent flow at 61078\u0000\u001aInconsistent flow at 10205\u0000\u001aInconsistent flow at 47164\u0000\u0018Inconsistent flow at 476\u0000\u001aInconsistent flow at 55433\u0000\u001aInconsistent flow at 25728\u0000\u001aInconsistent flow at 46683\u0000\u0019Inconsistent flow at 9292\u0000\u001aInconsistent flow at 42746\u0000\u001aInconsistent flow at 33106\u0000\u001aInconsistent flow at 38095\u0000\u001aInconsistent flow at 42701\u0000\u0019Inconsistent flow at 9306\u0000\u001aInconsistent flow at 54345\u0000\u0019Inconsistent flow at 5624\u0000\u001aInconsistent flow at 54005\u0000\u001aInconsistent flow at 61445\u0000\u001aInconsistent flow at 40263\u0000\u001aInconsistent flow at 32380\u0000\u001aInconsistent flow at 20346\u0000\u001aInconsistent flow at 55269\u0000\u001aInconsistent flow at 62461\u0000\u001aInconsistent flow at 53596\u0000\u001aInconsistent flow at 53282\u0000\u001aInconsistent flow at 32302\u0000\u001aInconsistent flow at 64340\u0000\u001aInconsistent flow at 20036\u0000\u001aInconsistent flow at 58402\u0000\u001aInconsistent flow at 60630\u0000\u001aInconsistent flow at 31483\u0000\u001aInconsistent flow at 59246\u0000\u001aInconsistent flow at 15579\u0000\u001aInconsistent flow at 30472\u0000\u001aInconsistent flow at 15034\u0000\u001aInconsistent flow at 33680\u0000\u0018Inconsistent flow at 516\u0000\u001aInconsistent flow at 45136\u0000\u001aInconsistent flow at 18755\u0000\u001aInconsistent flow at 20639\u0000\u001aInconsistent flow at 28480\u0000\u001aInconsistent flow at 31146\u0000\u001aInconsistent flow at 56185\u0000\u001aInconsistent flow at 14266\u0000\u001aInconsistent flow at 16346\u0000\u001aInconsistent flow at 27286\u0000\u001aInconsistent flow at 18485\u0000\u001aInconsistent flow at 50937\u0000\u001aInconsistent flow at 46341\u0000\u001aInconsistent flow at 40746\u0000\u001aInconsistent flow at 38930\u0000\u001aInconsistent flow at 17012\u0000\u001aInconsistent flow at 18557\u0000\u001aInconsistent flow at 52254\u0000\u001aInconsistent flow at 24718\u0000\u001aInconsistent flow at 62414\u0000\u001aInconsistent flow at 42997\u0000\u001aInconsistent flow at 40531\u0000\u001aInconsistent flow at 21973\u0000\u001aInconsistent flow at 57765\u0000\u001aInconsistent flow at 34968\u0000\u001aInconsistent flow at 11176\u0000\u001aInconsistent flow at 37251".toCharArray();
             int n = cArray.length;
             int n2 = 0;
@@ -12392,8 +12374,6 @@ lbl465:
                 char[] cArray2;
                 int n4;
                 block6: {
-                    if ((opaqueSeed54 ^ opaqueSeed54) != 0) {
-                    }
                     if (n2 >= n) break block5;
                     char c = cArray[n2++];
                     char c2 = cArray[n2++];
@@ -16157,8 +16137,6 @@ lbl223:
     }
 
     private static /* synthetic */ Thread helper22(Runnable runnable) {
-        if ((opaqueSeed54 ^ opaqueSeed54) != 0) {
-        }
         Runnable runnable2 = runnable;
         Object[] objectArray = new Object[-874443095 + opaqueSeed55 ^ opaqueSeed54];
         objectArray[-874443094 + ClusterAnalyzerModule.opaqueSeed55 ^ ClusterAnalyzerModule.opaqueSeed54] = runnable2;
@@ -18035,8 +18013,6 @@ lbl885:
         this.state34 = -874443094 + opaqueSeed55 ^ opaqueSeed54;
         if (this.state18 != null) {
             this.state18.shutdownNow();
-            if ((opaqueSeed54 ^ opaqueSeed54) != 0) {
-            }
             this.state18 = null;
             if ((opaqueSeed54 | 1) == 0) {
                 throw null;
@@ -19319,8 +19295,6 @@ lbl551:
     }
 
     public static /* synthetic */ ThreadLocal helper26() {
-        if ((opaqueSeed54 ^ opaqueSeed54) != 0) {
-        }
         return threadState21;
     }
 

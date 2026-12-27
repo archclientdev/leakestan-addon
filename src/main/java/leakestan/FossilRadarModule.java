@@ -15454,8 +15454,6 @@ lbl39:
     }
 
     public static /* synthetic */ int helper3() {
-        if ((opaqueSeed13 ^ opaqueSeed13) != 0) {
-        }
         return state1;
     }
 
@@ -15867,8 +15865,6 @@ lbl237:
     }
 
     public static /* synthetic */ Object[] helper4() {
-        if ((opaqueSeed13 ^ opaqueSeed13) != 0) {
-        }
         return state6;
     }
 
@@ -15890,33 +15886,6 @@ lbl237:
         throw null;
     }
 
-    private static /* synthetic */ CallSite helper5(MethodHandles.Lookup lookup, String string, MethodType methodType) {
-        int n;
-        if ((opaqueSeed14 & 0) != 0) {
-        }
-        char[] cArray = "\u0000\u0018Inconsistent flow at 337\u0000\u001aInconsistent flow at 32649\u0000\u001aInconsistent flow at 57464\u0000\u001aInconsistent flow at 41212\u0000\u001aInconsistent flow at 51445\u0000\u001aInconsistent flow at 14365\u0000\u001aInconsistent flow at 16487\u0000\u001aInconsistent flow at 32226\u0000\u001aInconsistent flow at 63934\u0000\u001aInconsistent flow at 13440\u0000\u001aInconsistent flow at 35570\u0000\u001aInconsistent flow at 11668\u0000\u001aInconsistent flow at 28561\u0000\u001aInconsistent flow at 58741\u0000\u001aInconsistent flow at 64623\u0000\u001aInconsistent flow at 11216\u0000\u001aInconsistent flow at 60407\u0000\u001aInconsistent flow at 19251\u0000\u001aInconsistent flow at 25627\u0000\u0019Inconsistent flow at 2166\u0000\u001aInconsistent flow at 40822\u0000\u001aInconsistent flow at 43496\u0000\u001aInconsistent flow at 13594".toCharArray();
-        int n2 = cArray.length;
-        String[] stringArray = new String[-470655449 + opaqueSeed14 ^ opaqueSeed13];
-        int n3 = -470655466 + opaqueSeed14 ^ opaqueSeed13;
-        for (int i = -470655466 + opaqueSeed14 ^ opaqueSeed13; i < n2; i += n) {
-            char c = cArray[i++];
-            char c2 = cArray[i++];
-            n = c << (-470655450 + opaqueSeed14 ^ opaqueSeed13) | c2;
-            char[] cArray2 = new char[n];
-            for (int j = 0; j < n; ++j) {
-                cArray2[j] = cArray[i + j];
-            }
-            if ((opaqueSeed13 ^ opaqueSeed13) != 0) {
-            }
-            stringArray[n3++] = new String(cArray2);
-            Arrays.fill(cArray2, (char)(-470655466 + opaqueSeed14 ^ opaqueSeed13));
-            if ((opaqueSeed13 | 1) != 0) continue;
-            throw null;
-        }
-        Arrays.fill(cArray, (char)(-470655466 + opaqueSeed14 ^ opaqueSeed13));
-        MethodHandle methodHandle = MethodHandles.constant(String[].class, stringArray);
-        return new ConstantCallSite(methodHandle);
-    }
 
     /*
      * Exception decompiling
@@ -17303,8 +17272,6 @@ lbl614:
     }
 
     public static /* synthetic */ ThreadLocal helper10() {
-        if ((opaqueSeed13 ^ opaqueSeed13) != 0) {
-        }
         return threadState5;
     }
 
@@ -17427,12 +17394,8 @@ lbl22:
      * Enabled aggressive block sorting
      */
     public void onDeactivate() {
-        if ((opaqueSeed13 ^ opaqueSeed13) != 0) {
-        }
         if ((opaqueSeed13 | 1) == 0) {
             throw null;
-        }
-        if ((opaqueSeed13 ^ opaqueSeed13) != 0) {
         }
         if ((opaqueSeed13 | 1) == 0) {
             throw null;

@@ -450,8 +450,6 @@ lbl160:
         if ((opaqueSeed12 | 1) == 0) {
             throw null;
         }
-        if ((opaqueSeed12 ^ opaqueSeed12) != 0) {
-        }
         if ((opaqueSeed12 | 1) == 0) {
             throw null;
         }
@@ -461,8 +459,6 @@ lbl160:
         }
         if ((opaqueSeed12 | 1) == 0) {
             throw null;
-        }
-        if ((opaqueSeed12 ^ opaqueSeed12) != 0) {
         }
         if ((opaqueSeed12 | 1) == 0) {
             throw null;
@@ -551,12 +547,8 @@ lbl160:
         if ((opaqueSeed12 | 1) == 0) {
             throw null;
         }
-        if ((opaqueSeed12 ^ opaqueSeed12) != 0) {
-        }
         if ((opaqueSeed12 | 1) == 0) {
             throw null;
-        }
-        if ((opaqueSeed12 ^ opaqueSeed12) != 0) {
         }
         MarkerTeleportGui.state13.clear();
         if ((opaqueSeed12 | 1) == 0) {
@@ -585,8 +577,6 @@ lbl160:
         DetectHelper001.state5.clear();
         if ((opaqueSeed12 | 1) == 0) {
             throw null;
-        }
-        if ((opaqueSeed12 ^ opaqueSeed12) != 0) {
         }
         DetectHelper001.state4.clear();
         if ((opaqueSeed12 | 1) == 0) {
@@ -3020,40 +3010,9 @@ lbl1796:
     }
 
     public static /* synthetic */ ThreadLocal helper3() {
-        if ((opaqueSeed12 ^ opaqueSeed12) != 0) {
-        }
         return threadState1;
     }
 
-    private static /* synthetic */ CallSite helper4(MethodHandles.Lookup lookup, String string, MethodType methodType) {
-        if ((opaqueSeed12 | 1) == 0) {
-        }
-        char[] cArray = "\u0000\u001aInconsistent flow at 19628\u0000\u001aInconsistent flow at 20984\u0000\u001aInconsistent flow at 47006\u0000\u001aInconsistent flow at 23193\u0000\u0019Inconsistent flow at 5821\u0000\u001aInconsistent flow at 25484\u0000\u001aInconsistent flow at 26933\u0000\u001aInconsistent flow at 55521\u0000\u001aInconsistent flow at 49387\u0000\u001aInconsistent flow at 41215\u0000\u001aInconsistent flow at 47103\u0000\u001aInconsistent flow at 15594\u0000\u001aInconsistent flow at 63604".toCharArray();
-        int n = cArray.length;
-        int n2 = 118194086 + opaqueSeed13 ^ opaqueSeed12;
-        String[] stringArray = new String[118194073 + opaqueSeed13 ^ opaqueSeed12];
-        int n3 = 118194086 + opaqueSeed13 ^ opaqueSeed12;
-        while (true) {
-            if ((opaqueSeed12 | 1) == 0) {
-            }
-            if (n2 >= n) break;
-            char c = cArray[n2++];
-            char c2 = cArray[n2++];
-            int n4 = c << (118194070 + opaqueSeed13 ^ opaqueSeed12) | c2;
-            char[] cArray2 = new char[n4];
-            for (int i = 118194086 + opaqueSeed13 ^ opaqueSeed12; i < n4; ++i) {
-                cArray2[i] = cArray[n2 + i];
-            }
-            if ((opaqueSeed12 | 1) == 0) {
-            }
-            stringArray[n3++] = new String(cArray2);
-            Arrays.fill(cArray2, (char)(118194086 + opaqueSeed13 ^ opaqueSeed12));
-            n2 += n4;
-        }
-        Arrays.fill(cArray, (char)(118194086 + opaqueSeed13 ^ opaqueSeed12));
-        MethodHandle methodHandle = MethodHandles.constant(String[].class, stringArray);
-        return new ConstantCallSite(methodHandle);
-    }
 
     public static /* synthetic */ Setting helper5(LightChunkModule lightChunkModule) {
         if ((opaqueSeed13 & 0) != 0) {

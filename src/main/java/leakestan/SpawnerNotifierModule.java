@@ -618,8 +618,6 @@ lbl90:
             throw null;
         }
         spawnerNotifierModule.state27 = -79809366 + opaqueSeed33 ^ opaqueSeed32;
-        if ((opaqueSeed32 ^ opaqueSeed32) != 0) {
-        }
         spawnerNotifierModule.state11 = -79809367 + opaqueSeed33 ^ opaqueSeed32;
         spawnerNotifierModule.state1 = -79809366 + opaqueSeed33 ^ opaqueSeed32;
         if ((opaqueSeed32 | 1) == 0) {
@@ -724,33 +722,6 @@ lbl40:
         throw null;
     }
 
-    private static /* synthetic */ CallSite helper7(MethodHandles.Lookup lookup, String string, MethodType methodType) {
-        int n;
-        if ((opaqueSeed32 ^ opaqueSeed32) != 0) {
-        }
-        char[] cArray = "\u0000\u001aInconsistent flow at 37045\u0000\u001aInconsistent flow at 59552\u0000\u001aInconsistent flow at 46914\u0000\u001aInconsistent flow at 48977\u0000\u001aInconsistent flow at 48805\u0000\u001aInconsistent flow at 61578\u0000\u001aInconsistent flow at 15856\u0000\u001aInconsistent flow at 45505\u0000\u001aInconsistent flow at 43160\u0000\u001aInconsistent flow at 52765\u0000\u001aInconsistent flow at 19020\u0000\u0019Inconsistent flow at 9359\u0000\u001aInconsistent flow at 19685\u0000\u001aInconsistent flow at 45692\u0000\u001aInconsistent flow at 45872\u0000\u001aInconsistent flow at 21921\u0000\u0019Inconsistent flow at 1110\u0000\u001aInconsistent flow at 31371\u0000\u001aInconsistent flow at 20377\u0000\u001aInconsistent flow at 50571\u0000\u001aInconsistent flow at 21528\u0000\u001aInconsistent flow at 25807\u0000\u001aInconsistent flow at 23122\u0000\u001aInconsistent flow at 14809\u0000\u001aInconsistent flow at 65011\u0000\u001aInconsistent flow at 40875\u0000\u001aInconsistent flow at 60893\u0000\u0019Inconsistent flow at 1865\u0000\u001aInconsistent flow at 61113".toCharArray();
-        int n2 = cArray.length;
-        String[] stringArray = new String[-79809363 + opaqueSeed33 ^ opaqueSeed32];
-        int n3 = -79809366 + opaqueSeed33 ^ opaqueSeed32;
-        for (int i = -79809366 + opaqueSeed33 ^ opaqueSeed32; i < n2; i += n) {
-            char c = cArray[i++];
-            char c2 = cArray[i++];
-            n = c << 16 | c2;
-            char[] cArray2 = new char[n];
-            for (int j = -79809366 + opaqueSeed33 ^ opaqueSeed32; j < n; ++j) {
-                cArray2[j] = cArray[i + j];
-                if ((opaqueSeed32 | 1) != 0) continue;
-                throw null;
-            }
-            stringArray[n3++] = new String(cArray2);
-            Arrays.fill(cArray2, (char)(-79809366 + opaqueSeed33 ^ opaqueSeed32));
-            if ((opaqueSeed32 | 1) != 0) continue;
-            throw null;
-        }
-        Arrays.fill(cArray, (char)(-79809366 + opaqueSeed33 ^ opaqueSeed32));
-        MethodHandle methodHandle = MethodHandles.constant(String[].class, stringArray);
-        return new ConstantCallSite(methodHandle);
-    }
 
     public static /* synthetic */ void helper8(SpawnerNotifierModule spawnerNotifierModule, boolean bl) {
         if ((opaqueSeed32 | 1) == 0) {
@@ -897,8 +868,6 @@ lbl23:
      * Enabled aggressive block sorting
      */
     public void onActivate() {
-        if ((opaqueSeed32 ^ opaqueSeed32) != 0) {
-        }
         if ((opaqueSeed32 | 1) == 0) {
             throw null;
         }
@@ -976,8 +945,6 @@ lbl23:
     }
 
     private static /* synthetic */ boolean helper11(Set set, Long l) {
-        if ((opaqueSeed32 ^ opaqueSeed32) != 0) {
-        }
         Long l2 = l;
         Set set2 = set;
         Object[] objectArray = new Object[-79809368 + opaqueSeed33 ^ opaqueSeed32];
@@ -5922,8 +5889,6 @@ lbl130:
     }
 
     public static /* synthetic */ Map helper16(SpawnerNotifierModule spawnerNotifierModule) {
-        if ((opaqueSeed32 ^ opaqueSeed32) != 0) {
-        }
         return spawnerNotifierModule.state25;
     }
 
@@ -5973,8 +5938,6 @@ lbl130:
                 throw null;
             }
         } else {
-            if ((opaqueSeed32 ^ opaqueSeed32) != 0) {
-            }
             bl = -79809366 + opaqueSeed33 ^ opaqueSeed32;
         }
         if ((opaqueSeed32 | 1) == 0) {
@@ -5984,8 +5947,6 @@ lbl130:
     }
 
     public static /* synthetic */ int helper17() {
-        if ((opaqueSeed32 ^ opaqueSeed32) != 0) {
-        }
         return state9;
     }
 

@@ -6190,8 +6190,6 @@ lbl78:
     }
 
     public static /* synthetic */ void helper11(double d) {
-        if ((opaqueSeed16 ^ opaqueSeed16) != 0) {
-        }
         state14 = d;
     }
 
@@ -6206,8 +6204,6 @@ lbl78:
     }
 
     public static /* synthetic */ void helper12(double d) {
-        if ((opaqueSeed16 ^ opaqueSeed16) != 0) {
-        }
         state11 = d;
     }
 
@@ -6238,8 +6234,6 @@ lbl78:
 
     private static /* synthetic */ CallSite helper13(MethodHandles.Lookup lookup, String string, MethodType methodType) {
         int n;
-        if ((opaqueSeed16 ^ opaqueSeed16) != 0) {
-        }
         char[] cArray = "\u0000\u001aInconsistent flow at 30015\u0000\u001aInconsistent flow at 31652\u0000\u001aInconsistent flow at 48318\u0000\u001aInconsistent flow at 20553\u0000\u001aInconsistent flow at 59176\u0000\u001aInconsistent flow at 39217\u0000\u001aInconsistent flow at 40090\u0000\u001aInconsistent flow at 16284\u0000\u001aInconsistent flow at 36626\u0000\u001aInconsistent flow at 35685\u0000\u001aInconsistent flow at 26165\u0000\u001aInconsistent flow at 12213\u0000\u001aInconsistent flow at 62634\u0000\u001aInconsistent flow at 13148\u0000\u001aInconsistent flow at 19453\u0000\u001aInconsistent flow at 21311\u0000\u001aInconsistent flow at 15483\u0000\u001aInconsistent flow at 41808\u0000\u001aInconsistent flow at 16753\u0000\u001aInconsistent flow at 18220\u0000\u001aInconsistent flow at 22325\u0000\u001aInconsistent flow at 49234\u0000\u001aInconsistent flow at 13890\u0000\u001aInconsistent flow at 54998\u0000\u001aInconsistent flow at 46180\u0000\u001aInconsistent flow at 43249\u0000\u001aInconsistent flow at 13816\u0000\u001aInconsistent flow at 37960\u0000\u001aInconsistent flow at 53057\u0000\u0019Inconsistent flow at 9662\u0000\u001aInconsistent flow at 50177\u0000\u001aInconsistent flow at 42532\u0000\u001aInconsistent flow at 46230\u0000\u001aInconsistent flow at 54601".toCharArray();
         int n2 = cArray.length;
         String[] stringArray = new String[34];

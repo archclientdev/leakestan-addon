@@ -37,8 +37,6 @@ public class HoleAnalyzer {
     private static /* synthetic */ long opaqueSeed13;
 
     public static /* synthetic */ String helper1() {
-        if ((opaqueSeed9 ^ opaqueSeed9) != 0) {
-        }
         return state6;
     }
 
@@ -268,8 +266,6 @@ lbl78:
     }
 
     public static /* synthetic */ Object[] helper4() {
-        if ((opaqueSeed9 ^ opaqueSeed9) != 0) {
-        }
         return state3;
     }
 
@@ -602,8 +598,6 @@ lbl154:
     }
 
     public static /* synthetic */ ThreadLocal helper6() {
-        if ((opaqueSeed9 ^ opaqueSeed9) != 0) {
-        }
         return threadState5;
     }
 
@@ -3484,8 +3478,6 @@ lbl535:
         String[] stringArray;
         char[] cArray;
         block6: {
-            if ((opaqueSeed9 ^ opaqueSeed9) != 0) {
-            }
             cArray = "\u0000\u001aInconsistent flow at 19751\u0000\u0019Inconsistent flow at 2211\u0000\u001aInconsistent flow at 18939\u0000\u001aInconsistent flow at 51307\u0000\u0019Inconsistent flow at 3312\u0000\u001aInconsistent flow at 34329\u0000\u001aInconsistent flow at 33796\u0000\u001aInconsistent flow at 19861\u0000\u001aInconsistent flow at 58295\u0000\u001aInconsistent flow at 17735\u0000\u0019Inconsistent flow at 2225\u0000\u0019Inconsistent flow at 2432\u0000\u0019Inconsistent flow at 7437".toCharArray();
             int n = cArray.length;
             int n2 = -175901284 + opaqueSeed10 ^ opaqueSeed9;

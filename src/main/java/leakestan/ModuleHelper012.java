@@ -1171,8 +1171,6 @@ lbl293:
     }
 
     public static /* synthetic */ int helper3(ModuleHelper012 moduleHelper012) {
-        if ((opaqueSeed10 ^ opaqueSeed10) != 0) {
-        }
         return moduleHelper012.state5;
     }
 

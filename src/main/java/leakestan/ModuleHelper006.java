@@ -289,8 +289,6 @@ lbl77:
                 char[] cArray2;
                 int n4;
                 block6: {
-                    if ((opaqueSeed11 ^ opaqueSeed11) != 0) {
-                    }
                     if (n2 >= n) break block5;
                     char c = cArray[n2++];
                     char c2 = cArray[n2++];
@@ -2728,8 +2726,6 @@ lbl23:
     }
 
     public static /* synthetic */ Runnable helper7(ModuleHelper006 moduleHelper006) {
-        if ((opaqueSeed11 ^ opaqueSeed11) != 0) {
-        }
         return moduleHelper006.state9;
     }
 
@@ -2765,8 +2761,6 @@ lbl23:
     }
 
     public static /* synthetic */ long helper10(ModuleHelper006 moduleHelper006) {
-        if ((opaqueSeed11 ^ opaqueSeed11) != 0) {
-        }
         return moduleHelper006.state7;
     }
 

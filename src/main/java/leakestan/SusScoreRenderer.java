@@ -1149,8 +1149,6 @@ lbl294:
                 return null;
             }
             case -1830173761: {
-                if ((opaqueSeed2 ^ opaqueSeed2) != 0) {
-                }
                 ((MarkerDistanceRenderer)object).L();
                 return null;
             }

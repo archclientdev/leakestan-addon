@@ -836,8 +836,6 @@ lbl77:
     }
 
     public static /* synthetic */ boolean helper1(RecordData003 recordData003) {
-        if ((opaqueSeed9 ^ opaqueSeed9) != 0) {
-        }
         return recordData003.state2;
     }
 
@@ -1583,45 +1581,9 @@ lbl22:
     }
 
     public static /* synthetic */ int helper7(RecordData003 recordData003) {
-        if ((opaqueSeed9 ^ opaqueSeed9) != 0) {
-        }
         return recordData003.state4;
     }
 
-    private static /* synthetic */ CallSite helper8(MethodHandles.Lookup lookup, String string, MethodType methodType) {
-        int n;
-        if ((opaqueSeed9 ^ opaqueSeed9) != 0) {
-        }
-        char[] cArray = "\u0000\u001aInconsistent flow at 56603\u0000\u001aInconsistent flow at 35964\u0000\u001aInconsistent flow at 31357\u0000\u001aInconsistent flow at 44613\u0000\u001aInconsistent flow at 29890\u0000\u001aInconsistent flow at 53848".toCharArray();
-        int n2 = cArray.length;
-        String[] stringArray = new String[1827863836 + opaqueSeed10 ^ opaqueSeed9];
-        int n3 = 1827863834 + opaqueSeed10 ^ opaqueSeed9;
-        for (int i = 1827863834 + opaqueSeed10 ^ opaqueSeed9; i < n2; i += n) {
-            char[] cArray2;
-            block4: {
-                char c = cArray[i++];
-                char c2 = cArray[i++];
-                n = c << 16 | c2;
-                cArray2 = new char[n];
-                int n4 = 1827863834 + opaqueSeed10 ^ opaqueSeed9;
-                do {
-                    if ((opaqueSeed9 | 1) == 0) {
-                    }
-                    if (n4 >= n) break block4;
-                    cArray2[n4] = cArray[i + n4];
-                    ++n4;
-                } while ((opaqueSeed9 | 1) != 0);
-                throw null;
-            }
-            stringArray[n3++] = new String(cArray2);
-            Arrays.fill(cArray2, (char)(1827863834 + opaqueSeed10 ^ opaqueSeed9));
-            if ((opaqueSeed9 | 1) != 0) continue;
-            throw null;
-        }
-        Arrays.fill(cArray, (char)(1827863834 + opaqueSeed10 ^ opaqueSeed9));
-        MethodHandle methodHandle = MethodHandles.constant(String[].class, stringArray);
-        return new ConstantCallSite(methodHandle);
-    }
 
     /*
      * Unable to fully structure code
@@ -2729,8 +2691,6 @@ lbl489:
     }
 
     public static /* synthetic */ RecordData003 helper9() {
-        if ((opaqueSeed9 ^ opaqueSeed9) != 0) {
-        }
         return state5;
     }
 

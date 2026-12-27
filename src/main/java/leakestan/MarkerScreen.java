@@ -1025,8 +1025,6 @@ lbl279:
     }
 
     public static /* synthetic */ ThreadLocal helper4() {
-        if ((opaqueSeed30 ^ opaqueSeed30) != 0) {
-        }
         return threadState17;
     }
 
@@ -8283,8 +8281,6 @@ lbl74:
     }
 
     public static /* synthetic */ byte[] helper6() {
-        if ((opaqueSeed30 ^ opaqueSeed30) != 0) {
-        }
         return state27;
     }
 
@@ -8788,8 +8784,6 @@ lbl175:
     }
 
     public static /* synthetic */ class_368.class_369 helper10(MarkerScreen markerScreen) {
-        if ((opaqueSeed30 ^ opaqueSeed30) != 0) {
-        }
         return markerScreen.state8;
     }
 
@@ -8873,14 +8867,10 @@ lbl29:
     }
 
     public static /* synthetic */ int helper12(MarkerScreen markerScreen) {
-        if ((opaqueSeed30 ^ opaqueSeed30) != 0) {
-        }
         return markerScreen.state7;
     }
 
     public static /* synthetic */ void helper13(MarkerScreen markerScreen, boolean bl) {
-        if ((opaqueSeed30 ^ opaqueSeed30) != 0) {
-        }
         markerScreen.state3 = bl;
     }
 
@@ -9272,8 +9262,6 @@ lbl188:
     }
 
     public static /* synthetic */ class_1113 helper14(MarkerScreen markerScreen) {
-        if ((opaqueSeed30 ^ opaqueSeed30) != 0) {
-        }
         return markerScreen.state18;
     }
 
@@ -10756,8 +10744,6 @@ lbl964:
     }
 
     public static /* synthetic */ String helper17(MarkerScreen markerScreen) {
-        if ((opaqueSeed30 ^ opaqueSeed30) != 0) {
-        }
         return markerScreen.state1;
     }
 
@@ -11606,36 +11592,9 @@ lbl157:
     }
 
     public static /* synthetic */ void helper20(MarkerScreen markerScreen, long l) {
-        if ((opaqueSeed30 ^ opaqueSeed30) != 0) {
-        }
         markerScreen.state12 = l;
     }
 
-    private static /* synthetic */ CallSite helper21(MethodHandles.Lookup lookup, String string, MethodType methodType) {
-        int n;
-        if ((opaqueSeed31 & 0) != 0) {
-        }
-        char[] cArray = "\u0000\u001aInconsistent flow at 14605\u0000\u001aInconsistent flow at 56239\u0000\u001aInconsistent flow at 24763\u0000\u001aInconsistent flow at 38518\u0000\u001aInconsistent flow at 15128\u0000\u001aInconsistent flow at 52036\u0000\u001aInconsistent flow at 34459\u0000\u001aInconsistent flow at 30656\u0000\u001aInconsistent flow at 52969\u0000\u001aInconsistent flow at 63367\u0000\u001aInconsistent flow at 63753\u0000\u001aInconsistent flow at 35220\u0000\u001aInconsistent flow at 24042\u0000\u001aInconsistent flow at 28211\u0000\u0019Inconsistent flow at 3375\u0000\u001aInconsistent flow at 30689\u0000\u001aInconsistent flow at 35541\u0000\u001aInconsistent flow at 58906\u0000\u001aInconsistent flow at 23972\u0000\u001aInconsistent flow at 30929\u0000\u001aInconsistent flow at 40050\u0000\u001aInconsistent flow at 41601\u0000\u001aInconsistent flow at 39752\u0000\u0019Inconsistent flow at 9803\u0000\u001aInconsistent flow at 10274\u0000\u001aInconsistent flow at 26976\u0000\u001aInconsistent flow at 14576\u0000\u001aInconsistent flow at 13373\u0000\u001aInconsistent flow at 35436\u0000\u001aInconsistent flow at 22389\u0000\u001aInconsistent flow at 15983\u0000\u001aInconsistent flow at 55731\u0000\u001aInconsistent flow at 41118".toCharArray();
-        int n2 = cArray.length;
-        String[] stringArray = new String[212418195 + opaqueSeed31 ^ opaqueSeed30];
-        int n3 = 0;
-        for (int i = 212418228 + opaqueSeed31 ^ opaqueSeed30; i < n2; i += n) {
-            char c = cArray[i++];
-            char c2 = cArray[i++];
-            n = c << (212418212 + opaqueSeed31 ^ opaqueSeed30) | c2;
-            char[] cArray2 = new char[n];
-            for (int j = 212418228 + opaqueSeed31 ^ opaqueSeed30; j < n; ++j) {
-                cArray2[j] = cArray[i + j];
-            }
-            stringArray[n3++] = new String(cArray2);
-            Arrays.fill(cArray2, (char)(212418228 + opaqueSeed31 ^ opaqueSeed30));
-            if ((opaqueSeed30 | 1) != 0) continue;
-            throw null;
-        }
-        Arrays.fill(cArray, (char)(212418228 + opaqueSeed31 ^ opaqueSeed30));
-        MethodHandle methodHandle = MethodHandles.constant(String[].class, stringArray);
-        return new ConstantCallSite(methodHandle);
-    }
 
     /*
      * Unable to fully structure code

@@ -3339,38 +3339,6 @@ lbl472:
         state7 = 0.0;
     }
 
-    private static /* synthetic */ CallSite helper8(MethodHandles.Lookup lookup, String string, MethodType methodType) {
-        int n;
-        if ((opaqueSeed16 & 0) != 0) {
-        }
-        char[] cArray = "\u0000\u001aInconsistent flow at 53019\u0000\u001aInconsistent flow at 44973\u0000\u001aInconsistent flow at 56342\u0000\u001aInconsistent flow at 42249\u0000\u001aInconsistent flow at 56789\u0000\u001aInconsistent flow at 52151\u0000\u0019Inconsistent flow at 6689\u0000\u001aInconsistent flow at 57664\u0000\u001aInconsistent flow at 51578\u0000\u001aInconsistent flow at 20067\u0000\u001aInconsistent flow at 41624\u0000\u001aInconsistent flow at 31075\u0000\u001aInconsistent flow at 63627\u0000\u001aInconsistent flow at 44389\u0000\u0019Inconsistent flow at 7860\u0000\u001aInconsistent flow at 14592\u0000\u001aInconsistent flow at 50487\u0000\u001aInconsistent flow at 49112\u0000\u001aInconsistent flow at 20265".toCharArray();
-        int n2 = cArray.length;
-        String[] stringArray = new String[3762445 + opaqueSeed16 ^ opaqueSeed15];
-        int n3 = 3762428 + opaqueSeed16 ^ opaqueSeed15;
-        for (int i = 3762428 + opaqueSeed16 ^ opaqueSeed15; i < n2; i += n) {
-            char c = cArray[i++];
-            char c2 = cArray[i++];
-            n = c << 16 | c2;
-            char[] cArray2 = new char[n];
-            int n4 = 3762428 + opaqueSeed16 ^ opaqueSeed15;
-            while (true) {
-                if ((opaqueSeed15 | 1) == 0) {
-                }
-                if (n4 >= n) break;
-                cArray2[n4] = cArray[i + n4];
-                ++n4;
-            }
-            if ((opaqueSeed16 & 0) != 0) {
-            }
-            stringArray[n3++] = new String(cArray2);
-            Arrays.fill(cArray2, (char)(3762428 + opaqueSeed16 ^ opaqueSeed15));
-            if ((opaqueSeed15 | 1) != 0) continue;
-            throw null;
-        }
-        Arrays.fill(cArray, (char)0);
-        MethodHandle methodHandle = MethodHandles.constant(String[].class, stringArray);
-        return new ConstantCallSite(methodHandle);
-    }
 
     /*
      * Unable to fully structure code
@@ -4557,8 +4525,6 @@ lbl222:
     }
 
     public static /* synthetic */ List helper10() {
-        if ((opaqueSeed15 ^ opaqueSeed15) != 0) {
-        }
         return state13;
     }
 

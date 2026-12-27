@@ -612,8 +612,6 @@ lbl166:
         String[] stringArray;
         char[] cArray;
         block5: {
-            if ((opaqueSeed11 ^ opaqueSeed11) != 0) {
-            }
             cArray = "\u0000\u0019Inconsistent flow at 9362\u0000\u001aInconsistent flow at 55465\u0000\u001aInconsistent flow at 31800\u0000\u001aInconsistent flow at 46881".toCharArray();
             int n = cArray.length;
             int n2 = 0;
@@ -635,8 +633,6 @@ lbl166:
                 n2 += n4;
             } while ((opaqueSeed11 | 1) != 0);
             throw null;
-        }
-        if ((opaqueSeed11 ^ opaqueSeed11) != 0) {
         }
         Arrays.fill(cArray, (char)(-2035805576 + opaqueSeed12 ^ opaqueSeed11));
         MethodHandle methodHandle = MethodHandles.constant(String[].class, stringArray);
@@ -814,8 +810,6 @@ lbl67:
     }
 
     public static /* synthetic */ double helper6(MarkerRenderData markerRenderData) {
-        if ((opaqueSeed11 ^ opaqueSeed11) != 0) {
-        }
         return markerRenderData.state3;
     }
 
@@ -990,15 +984,11 @@ lbl61:
      */
     @Override
     public int hashCode() {
-        if ((opaqueSeed11 ^ opaqueSeed11) != 0) {
-        }
         if ((opaqueSeed11 | 1) == 0) {
             throw null;
         }
         if ((opaqueSeed11 | 1) == 0) {
             throw null;
-        }
-        if ((opaqueSeed11 ^ opaqueSeed11) != 0) {
         }
         if ((opaqueSeed11 | 1) == 0) {
             throw null;
@@ -1108,8 +1098,6 @@ lbl43:
     }
 
     public static /* synthetic */ double helper7(MarkerRenderData markerRenderData) {
-        if ((opaqueSeed11 ^ opaqueSeed11) != 0) {
-        }
         return markerRenderData.state9;
     }
 
@@ -1376,8 +1364,6 @@ lbl64:
     }
 
     public static /* synthetic */ double helper11(MarkerRenderData markerRenderData) {
-        if ((opaqueSeed11 ^ opaqueSeed11) != 0) {
-        }
         return markerRenderData.state8;
     }
 

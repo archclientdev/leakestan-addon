@@ -528,8 +528,6 @@ lbl227:
     }
 
     public static /* synthetic */ double helper2(BaseSiteDetector baseSiteDetector) {
-        if ((opaqueSeed9 ^ opaqueSeed9) != 0) {
-        }
         return baseSiteDetector.state3;
     }
 
@@ -1028,8 +1026,6 @@ lbl261:
     }
 
     public static /* synthetic */ void helper4(BaseSiteDetector baseSiteDetector, double d) {
-        if ((opaqueSeed9 ^ opaqueSeed9) != 0) {
-        }
         baseSiteDetector.state2 = d;
     }
 
@@ -1281,8 +1277,6 @@ lbl97:
     }
 
     public static /* synthetic */ void helper8(BaseSiteDetector baseSiteDetector, double d) {
-        if ((opaqueSeed9 ^ opaqueSeed9) != 0) {
-        }
         baseSiteDetector.state6 = d;
     }
 
@@ -1298,8 +1292,6 @@ lbl97:
             stringArray = new String[-1383610173 + opaqueSeed10 ^ opaqueSeed9];
             int n3 = -1383610174 + opaqueSeed10 ^ opaqueSeed9;
             do {
-                if ((opaqueSeed9 ^ opaqueSeed9) != 0) {
-                }
                 if (n2 >= n) break block4;
                 char c = cArray[n2++];
                 char c2 = cArray[n2++];
@@ -1334,14 +1326,10 @@ lbl97:
     }
 
     public static /* synthetic */ double helper12(BaseSiteDetector baseSiteDetector) {
-        if ((opaqueSeed9 ^ opaqueSeed9) != 0) {
-        }
         return baseSiteDetector.state6;
     }
 
     public static /* synthetic */ double helper13(BaseSiteDetector baseSiteDetector) {
-        if ((opaqueSeed9 ^ opaqueSeed9) != 0) {
-        }
         return baseSiteDetector.state5;
     }
 

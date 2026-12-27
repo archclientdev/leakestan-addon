@@ -106,8 +106,6 @@ public class WorldHelper001 {
     }
 
     public static /* synthetic */ ConcurrentLinkedQueue helper2() {
-        if ((opaqueSeed13 ^ opaqueSeed13) != 0) {
-        }
         return state8;
     }
 
@@ -1196,8 +1194,6 @@ lbl611:
             stringArray = new String[-1943575462 + opaqueSeed14 ^ opaqueSeed13];
             int n3 = -1943575442 + opaqueSeed14 ^ opaqueSeed13;
             do {
-                if ((opaqueSeed13 ^ opaqueSeed13) != 0) {
-                }
                 if (n2 >= n) break block6;
                 char c = cArray[n2++];
                 char c2 = cArray[n2++];
@@ -1213,8 +1209,6 @@ lbl611:
                 n2 += n4;
             } while ((opaqueSeed13 | 1) != 0);
             throw null;
-        }
-        if ((opaqueSeed13 ^ opaqueSeed13) != 0) {
         }
         Arrays.fill(cArray, (char)(-1943575442 + opaqueSeed14 ^ opaqueSeed13));
         MethodHandle methodHandle = MethodHandles.constant(String[].class, stringArray);

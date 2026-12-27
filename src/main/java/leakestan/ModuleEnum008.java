@@ -1966,8 +1966,6 @@ lbl959:
     }
 
     public static /* synthetic */ ModuleEnum008 helper2() {
-        if ((opaqueSeed20 ^ opaqueSeed20) != 0) {
-        }
         return state12;
     }
 
@@ -2203,8 +2201,6 @@ lbl37:
     }
 
     public static /* synthetic */ ModuleEnum008 helper4() {
-        if ((opaqueSeed20 ^ opaqueSeed20) != 0) {
-        }
         return state7;
     }
 
@@ -4019,14 +4015,10 @@ lbl918:
     }
 
     public static /* synthetic */ ModuleEnum008 helper5() {
-        if ((opaqueSeed20 ^ opaqueSeed20) != 0) {
-        }
         return state11;
     }
 
     public static /* synthetic */ ModuleEnum008[] helper6() {
-        if ((opaqueSeed20 ^ opaqueSeed20) != 0) {
-        }
         return state19;
     }
 
@@ -5633,8 +5625,6 @@ lbl895:
     }
 
     public static /* synthetic */ ModuleEnum008 helper8() {
-        if ((opaqueSeed20 ^ opaqueSeed20) != 0) {
-        }
         return state13;
     }
 
@@ -9449,8 +9439,6 @@ lbl1063:
     }
 
     public static /* synthetic */ ModuleEnum008 helper11() {
-        if ((opaqueSeed20 ^ opaqueSeed20) != 0) {
-        }
         return state10;
     }
 
@@ -9464,8 +9452,6 @@ lbl1063:
         String[] stringArray;
         char[] cArray;
         block5: {
-            if ((opaqueSeed20 ^ opaqueSeed20) != 0) {
-            }
             cArray = "\u0000\u001aInconsistent flow at 46793\u0000\u001aInconsistent flow at 42390\u0000\u001aInconsistent flow at 53231\u0000\u001aInconsistent flow at 19539\u0000\u001aInconsistent flow at 33823\u0000\u001aInconsistent flow at 10693\u0000\u001aInconsistent flow at 54284\u0000\u001aInconsistent flow at 28943\u0000\u0019Inconsistent flow at 6273\u0000\u001aInconsistent flow at 35800\u0000\u001aInconsistent flow at 25107\u0000\u001aInconsistent flow at 53019\u0000\u0019Inconsistent flow at 9528\u0000\u001aInconsistent flow at 30124\u0000\u0019Inconsistent flow at 4948\u0000\u001aInconsistent flow at 29740\u0000\u001aInconsistent flow at 53210\u0000\u001aInconsistent flow at 53230\u0000\u001aInconsistent flow at 42199\u0000\u001aInconsistent flow at 61945\u0000\u001aInconsistent flow at 65093\u0000\u001aInconsistent flow at 63032\u0000\u001aInconsistent flow at 47371\u0000\u001aInconsistent flow at 63421\u0000\u001aInconsistent flow at 37749\u0000\u001aInconsistent flow at 33539\u0000\u001aInconsistent flow at 21524\u0000\u001aInconsistent flow at 52270\u0000\u001aInconsistent flow at 62916\u0000\u001aInconsistent flow at 12823\u0000\u001aInconsistent flow at 10683\u0000\u001aInconsistent flow at 23373\u0000\u001aInconsistent flow at 61192\u0000\u001aInconsistent flow at 21090\u0000\u001aInconsistent flow at 12267\u0000\u001aInconsistent flow at 48747\u0000\u001aInconsistent flow at 52838\u0000\u001aInconsistent flow at 20144\u0000\u0019Inconsistent flow at 3719\u0000\u001aInconsistent flow at 59311\u0000\u001aInconsistent flow at 34226\u0000\u001aInconsistent flow at 20270\u0000\u001aInconsistent flow at 64255\u0000\u001aInconsistent flow at 33074\u0000\u001aInconsistent flow at 46350\u0000\u001aInconsistent flow at 11853\u0000\u001aInconsistent flow at 50072\u0000\u0019Inconsistent flow at 5501\u0000\u0018Inconsistent flow at 939\u0000\u0019Inconsistent flow at 9253\u0000\u001aInconsistent flow at 48409".toCharArray();
             int n = cArray.length;
             int n2 = 753436082 + opaqueSeed21 ^ opaqueSeed20;
@@ -12961,14 +12947,10 @@ lbl944:
     }
 
     public static /* synthetic */ ModuleEnum008 helper15() {
-        if ((opaqueSeed20 ^ opaqueSeed20) != 0) {
-        }
         return state6;
     }
 
     public static /* synthetic */ ModuleEnum008 helper16() {
-        if ((opaqueSeed20 ^ opaqueSeed20) != 0) {
-        }
         return state16;
     }
 
@@ -14684,8 +14666,6 @@ lbl605:
     }
 
     public static /* synthetic */ ModuleEnum008 helper19() {
-        if ((opaqueSeed20 ^ opaqueSeed20) != 0) {
-        }
         return state4;
     }
 

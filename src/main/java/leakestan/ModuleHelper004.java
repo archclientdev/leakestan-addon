@@ -585,39 +585,8 @@ lbl262:
         throw null;
     }
 
-    private static /* synthetic */ CallSite helper2(MethodHandles.Lookup lookup, String string, MethodType methodType) {
-        int n;
-        if ((opaqueSeed4 ^ opaqueSeed4) != 0) {
-        }
-        char[] cArray = "\u0000\u001aInconsistent flow at 51841\u0000\u001aInconsistent flow at 29734\u0000\u001aInconsistent flow at 10096\u0000\u001aInconsistent flow at 47611\u0000\u001aInconsistent flow at 46043\u0000\u001aInconsistent flow at 32659\u0000\u001aInconsistent flow at 63868\u0000\u0019Inconsistent flow at 5457\u0000\u001aInconsistent flow at 35441\u0000\u001aInconsistent flow at 13272\u0000\u0017Inconsistent flow at 29\u0000\u001aInconsistent flow at 47580\u0000\u001aInconsistent flow at 32670\u0000\u001aInconsistent flow at 27178\u0000\u0018Inconsistent flow at 412\u0000\u001aInconsistent flow at 65001\u0000\u001aInconsistent flow at 65283".toCharArray();
-        int n2 = cArray.length;
-        String[] stringArray = new String[1370851357 + opaqueSeed5 ^ opaqueSeed4];
-        int n3 = 0;
-        for (int i = 1370851342 + opaqueSeed5 ^ opaqueSeed4; i < n2; i += n) {
-            char c = cArray[i++];
-            char c2 = cArray[i++];
-            n = c << (1370851358 + opaqueSeed5 ^ opaqueSeed4) | c2;
-            char[] cArray2 = new char[n];
-            for (int j = 1370851342 + opaqueSeed5 ^ opaqueSeed4; j < n; ++j) {
-                cArray2[j] = cArray[i + j];
-                if ((opaqueSeed4 | 1) != 0) continue;
-                throw null;
-            }
-            if ((opaqueSeed4 | 1) == 0) {
-            }
-            stringArray[n3++] = new String(cArray2);
-            Arrays.fill(cArray2, (char)(1370851342 + opaqueSeed5 ^ opaqueSeed4));
-            if ((opaqueSeed4 | 1) != 0) continue;
-            throw null;
-        }
-        Arrays.fill(cArray, (char)(1370851342 + opaqueSeed5 ^ opaqueSeed4));
-        MethodHandle methodHandle = MethodHandles.constant(String[].class, stringArray);
-        return new ConstantCallSite(methodHandle);
-    }
 
     public static /* synthetic */ TextOverlayModule helper3(ModuleHelper004 moduleHelper004) {
-        if ((opaqueSeed4 ^ opaqueSeed4) != 0) {
-        }
         return moduleHelper004.state1;
     }
 

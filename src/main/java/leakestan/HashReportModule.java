@@ -13960,27 +13960,6 @@ lbl491:
         throw new IllegalStateException("Decompilation failed");
     }
 
-    private static /* synthetic */ CallSite helper11(MethodHandles.Lookup lookup, String string, MethodType methodType) {
-        int n;
-        char[] cArray = "\u0000\u001aInconsistent flow at 13504\u0000\u0018Inconsistent flow at 751\u0000\u0019Inconsistent flow at 2165\u0000\u001aInconsistent flow at 42200\u0000\u001aInconsistent flow at 10800\u0000\u001aInconsistent flow at 18514\u0000\u001aInconsistent flow at 39699\u0000\u001aInconsistent flow at 40400\u0000\u001aInconsistent flow at 57445\u0000\u001aInconsistent flow at 28325\u0000\u001aInconsistent flow at 23712\u0000\u001aInconsistent flow at 49339\u0000\u001aInconsistent flow at 36323\u0000\u001aInconsistent flow at 13263\u0000\u0018Inconsistent flow at 444\u0000\u001aInconsistent flow at 37881\u0000\u001aInconsistent flow at 34971\u0000\u001aInconsistent flow at 63712\u0000\u001aInconsistent flow at 60378\u0000\u001aInconsistent flow at 52910\u0000\u001aInconsistent flow at 16789\u0000\u001aInconsistent flow at 65074\u0000\u001aInconsistent flow at 30546\u0000\u0019Inconsistent flow at 9615\u0000\u001aInconsistent flow at 29945\u0000\u001aInconsistent flow at 25624\u0000\u0019Inconsistent flow at 4664\u0000\u001aInconsistent flow at 44810\u0000\u001aInconsistent flow at 16573\u0000\u001aInconsistent flow at 27496\u0000\u001aInconsistent flow at 48016\u0000\u001aInconsistent flow at 21153\u0000\u001aInconsistent flow at 33841\u0000\u0019Inconsistent flow at 7922\u0000\u001aInconsistent flow at 31834\u0000\u001aInconsistent flow at 60749\u0000\u001aInconsistent flow at 61400\u0000\u001aInconsistent flow at 42010\u0000\u0019Inconsistent flow at 4853\u0000\u001aInconsistent flow at 46686\u0000\u001aInconsistent flow at 39895\u0000\u001aInconsistent flow at 64605\u0000\u001aInconsistent flow at 19732\u0000\u0019Inconsistent flow at 8801\u0000\u001aInconsistent flow at 46411\u0000\u0019Inconsistent flow at 9595\u0000\u001aInconsistent flow at 54424\u0000\u001aInconsistent flow at 41924\u0000\u0019Inconsistent flow at 3677\u0000\u001aInconsistent flow at 37052\u0000\u001aInconsistent flow at 20679\u0000\u001aInconsistent flow at 42117\u0000\u001aInconsistent flow at 45068\u0000\u001aInconsistent flow at 62340\u0000\u001aInconsistent flow at 40081\u0000\u001aInconsistent flow at 59469\u0000\u001aInconsistent flow at 18616\u0000\u001aInconsistent flow at 23885\u0000\u001aInconsistent flow at 23131\u0000\u0019Inconsistent flow at 1848\u0000\u001aInconsistent flow at 62630\u0000\u001aInconsistent flow at 54981\u0000\u001aInconsistent flow at 46207\u0000\u001aInconsistent flow at 14955\u0000\u001aInconsistent flow at 64350\u0000\u001aInconsistent flow at 35793\u0000\u001aInconsistent flow at 54990\u0000\u001aInconsistent flow at 35975\u0000\u001aInconsistent flow at 15633\u0000\u001aInconsistent flow at 18962\u0000\u001aInconsistent flow at 55810\u0000\u0019Inconsistent flow at 7327\u0000\u001aInconsistent flow at 58007\u0000\u0019Inconsistent flow at 2063\u0000\u001aInconsistent flow at 17233\u0000\u001aInconsistent flow at 57984\u0000\u001aInconsistent flow at 48321\u0000\u001aInconsistent flow at 35394\u0000\u001aInconsistent flow at 32342\u0000\u001aInconsistent flow at 24909\u0000\u0019Inconsistent flow at 2014\u0000\u001aInconsistent flow at 28384\u0000\u001aInconsistent flow at 39722\u0000\u001aInconsistent flow at 10641\u0000\u001aInconsistent flow at 38655\u0000\u001aInconsistent flow at 65060\u0000\u001aInconsistent flow at 23430\u0000\u001aInconsistent flow at 47432\u0000\u001aInconsistent flow at 64679\u0000\u001aInconsistent flow at 63110\u0000\u001aInconsistent flow at 17870\u0000\u001aInconsistent flow at 17588\u0000\u0019Inconsistent flow at 4643\u0000\u001aInconsistent flow at 33353\u0000\u001aInconsistent flow at 30815\u0000\u001aInconsistent flow at 22025\u0000\u001aInconsistent flow at 15720\u0000\u0019Inconsistent flow at 8830\u0000\u001aInconsistent flow at 46854\u0000\u001aInconsistent flow at 53167\u0000\u001aInconsistent flow at 54232\u0000\u001aInconsistent flow at 30021\u0000\u0019Inconsistent flow at 3025\u0000\u001aInconsistent flow at 16373\u0000\u001aInconsistent flow at 57913\u0000\u001aInconsistent flow at 47158\u0000\u001aInconsistent flow at 54133\u0000\u001aInconsistent flow at 29712\u0000\u001aInconsistent flow at 24050\u0000\u0019Inconsistent flow at 2273".toCharArray();
-        int n2 = cArray.length;
-        String[] stringArray = new String[110];
-        int n3 = 0;
-        for (int i = 0; i < n2; i += n) {
-            char c = cArray[i++];
-            char c2 = cArray[i++];
-            n = c << 16 | c2;
-            char[] cArray2 = new char[n];
-            for (int j = 0; j < n; ++j) {
-                cArray2[j] = cArray[i + j];
-            }
-            stringArray[n3++] = new String(cArray2);
-            Arrays.fill(cArray2, (char)0);
-        }
-        Arrays.fill(cArray, (char)0);
-        MethodHandle methodHandle = MethodHandles.constant(String[].class, stringArray);
-        return new ConstantCallSite(methodHandle);
-    }
 
     /*
      * Unable to fully structure code

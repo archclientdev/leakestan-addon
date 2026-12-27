@@ -828,8 +828,6 @@ lbl158:
     }
 
     public static /* synthetic */ SurfaceMode helper4() {
-        if ((opaqueSeed6 ^ opaqueSeed6) != 0) {
-        }
         return state2;
     }
 

@@ -279,35 +279,6 @@ lbl22:
         state1 = (flowTable7[1741879615 + opaqueSeed10 ^ opaqueSeed9] ^ (141201824 + opaqueSeed10 ^ opaqueSeed9)) + MarkerRenderData.state6 ^ (flowTable7[1741879614 + opaqueSeed10 ^ opaqueSeed9] ^ 0x17DBE60B) * MarkerRenderData.state6;
     }
 
-    private static /* synthetic */ CallSite helper4(MethodHandles.Lookup lookup, String string, MethodType methodType) {
-        if ((opaqueSeed9 | 1) == 0) {
-        }
-        char[] cArray = "\u0000\u001aInconsistent flow at 49108\u0000\u001aInconsistent flow at 26375\u0000\u001aInconsistent flow at 59409\u0000\u001aInconsistent flow at 31656\u0000\u0019Inconsistent flow at 3700\u0000\u0019Inconsistent flow at 2278\u0000\u001aInconsistent flow at 41014\u0000\u001aInconsistent flow at 14430".toCharArray();
-        int n = cArray.length;
-        int n2 = 1741879606 + opaqueSeed10 ^ opaqueSeed9;
-        String[] stringArray = new String[1741879598 + opaqueSeed10 ^ opaqueSeed9];
-        int n3 = 1741879606 + opaqueSeed10 ^ opaqueSeed9;
-        while (true) {
-            if ((opaqueSeed10 & 0) != 0) {
-            }
-            if (n2 >= n) break;
-            char c = cArray[n2++];
-            char c2 = cArray[n2++];
-            int n4 = c << (1741879622 + opaqueSeed10 ^ opaqueSeed9) | c2;
-            char[] cArray2 = new char[n4];
-            for (int i = 0; i < n4; ++i) {
-                cArray2[i] = cArray[n2 + i];
-                if ((opaqueSeed9 | 1) != 0) continue;
-                throw null;
-            }
-            stringArray[n3++] = new String(cArray2);
-            Arrays.fill(cArray2, (char)(1741879606 + opaqueSeed10 ^ opaqueSeed9));
-            n2 += n4;
-        }
-        Arrays.fill(cArray, (char)(1741879606 + opaqueSeed10 ^ opaqueSeed9));
-        MethodHandle methodHandle = MethodHandles.constant(String[].class, stringArray);
-        return new ConstantCallSite(methodHandle);
-    }
 
     /*
      * Exception decompiling
@@ -1387,8 +1358,6 @@ lbl279:
     }
 
     public static /* synthetic */ double helper8(ClusterRingRenderer clusterRingRenderer) {
-        if ((opaqueSeed9 ^ opaqueSeed9) != 0) {
-        }
         return clusterRingRenderer.state8;
     }
 

@@ -345,8 +345,6 @@ lbl156:
                 return null;
             }
             case -659708024: {
-                if ((opaqueSeed2 ^ opaqueSeed2) != 0) {
-                }
                 DetectHelper001.N(objectArray);
                 return null;
             }
@@ -357,8 +355,6 @@ lbl156:
                 return null;
             }
             case -176137914: {
-                if ((opaqueSeed2 ^ opaqueSeed2) != 0) {
-                }
                 DetectHelper001.n(objectArray);
                 return null;
             }

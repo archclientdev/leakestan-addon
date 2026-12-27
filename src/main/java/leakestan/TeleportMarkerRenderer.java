@@ -93,8 +93,6 @@ extends Record {
     private static /* synthetic */ String[] stringPool46;
 
     public static PoolBootstrap[] slotsArray1() {
-        if ((opaqueSeed16 ^ opaqueSeed16) != 0) {
-        }
         return TeleportMarkerRenderer.slotsArray2();
     }
 
@@ -130,8 +128,6 @@ extends Record {
     }
 
     public static /* synthetic */ void registerSlots3(PoolBootstrap[] poolBootstrapArray) {
-        if ((opaqueSeed16 ^ opaqueSeed16) != 0) {
-        }
         state15 = poolBootstrapArray;
     }
 
@@ -705,8 +701,6 @@ lbl226:
             }
             stringArray[n3++] = new String(cArray2);
             Arrays.fill(cArray2, (char)(-1543307002 + opaqueSeed17 ^ opaqueSeed16));
-        }
-        if ((opaqueSeed16 ^ opaqueSeed16) != 0) {
         }
         Arrays.fill(cArray, (char)(-1543307002 + opaqueSeed17 ^ opaqueSeed16));
         MethodHandle methodHandle = MethodHandles.constant(String[].class, stringArray);
@@ -3845,12 +3839,8 @@ lbl45:
      */
     @Override
     public boolean equals(Object object) {
-        if ((opaqueSeed16 ^ opaqueSeed16) != 0) {
-        }
         if ((opaqueSeed16 | 1) == 0) {
             throw null;
-        }
-        if ((opaqueSeed16 ^ opaqueSeed16) != 0) {
         }
         if ((opaqueSeed16 | 1) == 0) {
             throw null;
@@ -3859,15 +3849,11 @@ lbl45:
             throw null;
         }
         int n = flowTable5[-1543306893 + opaqueSeed17 ^ opaqueSeed16] ^ 0x9DCE246C ^ (flowTable5[-1543306883 + opaqueSeed17 ^ opaqueSeed16] ^ (481800252 + opaqueSeed17 ^ opaqueSeed16) ^ (flowTable5[-1543306880 + opaqueSeed17 ^ opaqueSeed16] ^ (-360073062 + opaqueSeed17 ^ opaqueSeed16)));
-        if ((opaqueSeed16 ^ opaqueSeed16) != 0) {
-        }
         int n2 = n;
         if ((opaqueSeed16 | 1) != 0) {
             n2 = flowTable5[-1543306882 + opaqueSeed17 ^ opaqueSeed16] ^ (464724307 + opaqueSeed17 ^ opaqueSeed16) ^ n2;
             if ((opaqueSeed16 | 1) == 0) {
                 throw null;
-            }
-            if ((opaqueSeed16 ^ opaqueSeed16) != 0) {
             }
             return (boolean)ObjectMethods.bootstrap("equals", new MethodHandle[]{TeleportMarkerRenderer.class, "AE;zb;es;e9;e_;n;t", "v6", "v7", "v8", "v9", "v10", "v11", "v12"}, this, object);
         }
@@ -5267,8 +5253,6 @@ lbl289:
     }
 
     public static /* synthetic */ double helper15(TeleportMarkerRenderer teleportMarkerRenderer) {
-        if ((opaqueSeed16 ^ opaqueSeed16) != 0) {
-        }
         return teleportMarkerRenderer.state7;
     }
 
@@ -6394,8 +6378,6 @@ lbl41:
     }
 
     public static void registerSlots17(PoolBootstrap[] poolBootstrapArray) {
-        if ((opaqueSeed16 ^ opaqueSeed16) != 0) {
-        }
         TeleportMarkerRenderer.registerSlots3(poolBootstrapArray);
     }
 

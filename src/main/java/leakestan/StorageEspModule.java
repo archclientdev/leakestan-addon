@@ -128,8 +128,6 @@ extends Module {
     private static /* synthetic */ String[] stringPool29;
 
     public static /* synthetic */ Setting helper1(StorageEspModule storageEspModule) {
-        if ((opaqueSeed32 ^ opaqueSeed32) != 0) {
-        }
         return storageEspModule.state17;
     }
 
@@ -164,8 +162,6 @@ extends Module {
     }
 
     public static /* synthetic */ Map helper3(StorageEspModule storageEspModule) {
-        if ((opaqueSeed32 ^ opaqueSeed32) != 0) {
-        }
         return storageEspModule.state15;
     }
 
@@ -6012,33 +6008,6 @@ lbl3491:
         throw null;
     }
 
-    private static /* synthetic */ CallSite helper5(MethodHandles.Lookup lookup, String string, MethodType methodType) {
-        int n;
-        if ((opaqueSeed32 | 1) == 0) {
-        }
-        char[] cArray = "\u0000\u001aInconsistent flow at 25233\u0000\u001aInconsistent flow at 23841\u0000\u001aInconsistent flow at 44624\u0000\u0019Inconsistent flow at 9113\u0000\u001aInconsistent flow at 10898\u0000\u001aInconsistent flow at 60264\u0000\u001aInconsistent flow at 20954\u0000\u001aInconsistent flow at 26795\u0000\u001aInconsistent flow at 59951\u0000\u001aInconsistent flow at 25022\u0000\u001aInconsistent flow at 35900\u0000\u001aInconsistent flow at 31984\u0000\u001aInconsistent flow at 32948\u0000\u0019Inconsistent flow at 4828\u0000\u001aInconsistent flow at 39633\u0000\u001aInconsistent flow at 47373\u0000\u001aInconsistent flow at 23280\u0000\u001aInconsistent flow at 40497\u0000\u001aInconsistent flow at 52671".toCharArray();
-        int n2 = cArray.length;
-        String[] stringArray = new String[-2106024307 + opaqueSeed33 ^ opaqueSeed32];
-        int n3 = -2106024292 + opaqueSeed33 ^ opaqueSeed32;
-        for (int i = -2106024292 + opaqueSeed33 ^ opaqueSeed32; i < n2; i += n) {
-            char c = cArray[i++];
-            char c2 = cArray[i++];
-            n = c << (-2106024308 + opaqueSeed33 ^ opaqueSeed32) | c2;
-            char[] cArray2 = new char[n];
-            for (int j = -2106024292 + opaqueSeed33 ^ opaqueSeed32; j < n; ++j) {
-                cArray2[j] = cArray[i + j];
-                if ((opaqueSeed32 | 1) != 0) continue;
-                throw null;
-            }
-            stringArray[n3++] = new String(cArray2);
-            Arrays.fill(cArray2, (char)(-2106024292 + opaqueSeed33 ^ opaqueSeed32));
-            if ((opaqueSeed32 | 1) != 0) continue;
-            throw null;
-        }
-        Arrays.fill(cArray, (char)0);
-        MethodHandle methodHandle = MethodHandles.constant(String[].class, stringArray);
-        return new ConstantCallSite(methodHandle);
-    }
 
     public static /* synthetic */ int helper6(StorageEspModule storageEspModule) {
         if ((opaqueSeed33 & 0) != 0) {
@@ -6047,8 +6016,6 @@ lbl3491:
     }
 
     public static /* synthetic */ Setting helper7(StorageEspModule storageEspModule) {
-        if ((opaqueSeed32 ^ opaqueSeed32) != 0) {
-        }
         return storageEspModule.state10;
     }
 
@@ -6097,8 +6064,6 @@ lbl3491:
     }
 
     public static /* synthetic */ Object[] helper8() {
-        if ((opaqueSeed32 ^ opaqueSeed32) != 0) {
-        }
         return state4;
     }
 
@@ -7090,8 +7055,6 @@ lbl21:
     }
 
     public static /* synthetic */ Setting helper10(StorageEspModule storageEspModule) {
-        if ((opaqueSeed32 ^ opaqueSeed32) != 0) {
-        }
         return storageEspModule.state20;
     }
 
@@ -7121,8 +7084,6 @@ lbl21:
     }
 
     public static /* synthetic */ Setting helper11(StorageEspModule storageEspModule) {
-        if ((opaqueSeed32 ^ opaqueSeed32) != 0) {
-        }
         return storageEspModule.state27;
     }
 
@@ -8920,8 +8881,6 @@ lbl76:
     }
 
     public static /* synthetic */ Setting helper20(StorageEspModule storageEspModule) {
-        if ((opaqueSeed32 ^ opaqueSeed32) != 0) {
-        }
         return storageEspModule.state29;
     }
 
@@ -8938,8 +8897,6 @@ lbl76:
     }
 
     public static /* synthetic */ Setting helper23(StorageEspModule storageEspModule) {
-        if ((opaqueSeed32 ^ opaqueSeed32) != 0) {
-        }
         return storageEspModule.state13;
     }
 
@@ -9305,8 +9262,6 @@ lbl249:
     }
 
     public static /* synthetic */ Setting helper24(StorageEspModule storageEspModule) {
-        if ((opaqueSeed32 ^ opaqueSeed32) != 0) {
-        }
         return storageEspModule.state19;
     }
 
@@ -9317,8 +9272,6 @@ lbl249:
     }
 
     public static /* synthetic */ Setting helper26(StorageEspModule storageEspModule) {
-        if ((opaqueSeed32 ^ opaqueSeed32) != 0) {
-        }
         return storageEspModule.state16;
     }
 

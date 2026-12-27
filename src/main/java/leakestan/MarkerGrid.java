@@ -81,8 +81,6 @@ extends Record {
     @Override
     public boolean equals(Object object) {
         int n;
-        if ((opaqueSeed15 ^ opaqueSeed15) != 0) {
-        }
         if ((opaqueSeed15 | 1) == 0) {
             throw null;
         }
@@ -965,31 +963,6 @@ lbl356:
         throw null;
     }
 
-    private static /* synthetic */ CallSite helper1(MethodHandles.Lookup lookup, String string, MethodType methodType) {
-        int n;
-        if ((opaqueSeed16 & 0) != 0) {
-        }
-        char[] cArray = "\u0000\u0019Inconsistent flow at 2842\u0000\u001aInconsistent flow at 38696\u0000\u001aInconsistent flow at 59685\u0000\u001aInconsistent flow at 38556\u0000\u001aInconsistent flow at 41391\u0000\u001aInconsistent flow at 42079\u0000\u0019Inconsistent flow at 6340\u0000\u001aInconsistent flow at 16308\u0000\u0019Inconsistent flow at 3569\u0000\u001aInconsistent flow at 14809\u0000\u001aInconsistent flow at 14608\u0000\u001aInconsistent flow at 44545\u0000\u0019Inconsistent flow at 9385\u0000\u0019Inconsistent flow at 3699\u0000\u001aInconsistent flow at 56536\u0000\u001aInconsistent flow at 59633\u0000\u0019Inconsistent flow at 8705\u0000\u001aInconsistent flow at 53508\u0000\u001aInconsistent flow at 16085\u0000\u001aInconsistent flow at 56103".toCharArray();
-        int n2 = cArray.length;
-        String[] stringArray = new String[868041438 + opaqueSeed16 ^ opaqueSeed15];
-        int n3 = 868041426 + opaqueSeed16 ^ opaqueSeed15;
-        for (int i = 868041426 + opaqueSeed16 ^ opaqueSeed15; i < n2; i += n) {
-            char c = cArray[i++];
-            char c2 = cArray[i++];
-            n = c << (868041442 + opaqueSeed16 ^ opaqueSeed15) | c2;
-            char[] cArray2 = new char[n];
-            for (int j = 868041426 + opaqueSeed16 ^ opaqueSeed15; j < n; ++j) {
-                cArray2[j] = cArray[i + j];
-            }
-            stringArray[n3++] = new String(cArray2);
-            Arrays.fill(cArray2, (char)(868041426 + opaqueSeed16 ^ opaqueSeed15));
-        }
-        if ((opaqueSeed15 ^ opaqueSeed15) != 0) {
-        }
-        Arrays.fill(cArray, (char)(868041426 + opaqueSeed16 ^ opaqueSeed15));
-        MethodHandle methodHandle = MethodHandles.constant(String[].class, stringArray);
-        return new ConstantCallSite(methodHandle);
-    }
 
     public static /* synthetic */ double helper2(MarkerGrid markerGrid) {
         if ((opaqueSeed16 & 0) != 0) {
@@ -4396,8 +4369,6 @@ lbl137:
     }
 
     public static /* synthetic */ ThreadLocal helper9() {
-        if ((opaqueSeed15 ^ opaqueSeed15) != 0) {
-        }
         return threadState11;
     }
 
@@ -4639,14 +4610,10 @@ lbl126:
     }
 
     public static /* synthetic */ void helper11(boolean bl) {
-        if ((opaqueSeed15 ^ opaqueSeed15) != 0) {
-        }
         state4 = bl;
     }
 
     public static /* synthetic */ double helper12(MarkerGrid markerGrid) {
-        if ((opaqueSeed15 ^ opaqueSeed15) != 0) {
-        }
         return markerGrid.state3;
     }
 

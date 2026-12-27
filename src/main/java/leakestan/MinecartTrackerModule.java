@@ -368,8 +368,6 @@ lbl78:
         if ((opaqueSeed20 | 1) == 0) {
             throw null;
         }
-        if ((opaqueSeed20 ^ opaqueSeed20) != 0) {
-        }
         this.state7 = List.of();
         if ((opaqueSeed20 | 1) == 0) {
             throw null;
@@ -1179,8 +1177,6 @@ lbl540:
         String[] stringArray = new String[1083885405 + opaqueSeed21 ^ opaqueSeed20];
         int n3 = 1083885386 + opaqueSeed21 ^ opaqueSeed20;
         while (true) {
-            if ((opaqueSeed20 ^ opaqueSeed20) != 0) {
-            }
             if (n2 >= n) break;
             char c = cArray[n2++];
             char c2 = cArray[n2++];
@@ -1190,8 +1186,6 @@ lbl540:
                 cArray2[i] = cArray[n2 + i];
                 if ((opaqueSeed20 | 1) != 0) continue;
                 throw null;
-            }
-            if ((opaqueSeed20 ^ opaqueSeed20) != 0) {
             }
             stringArray[n3++] = new String(cArray2);
             Arrays.fill(cArray2, (char)(1083885386 + opaqueSeed21 ^ opaqueSeed20));
@@ -2214,8 +2208,6 @@ lbl260:
     }
 
     public static /* synthetic */ Color helper8(MinecartTrackerModule minecartTrackerModule) {
-        if ((opaqueSeed20 ^ opaqueSeed20) != 0) {
-        }
         return minecartTrackerModule.state9;
     }
 
@@ -4917,8 +4909,6 @@ lbl1326:
         if ((opaqueSeed20 | 1) == 0) {
             throw null;
         }
-        if ((opaqueSeed20 ^ opaqueSeed20) != 0) {
-        }
         if (this.state1 != null) {
             this.state1.shutdownNow();
             if ((opaqueSeed20 | 1) == 0) {
@@ -4928,8 +4918,6 @@ lbl1326:
         this.state1 = null;
         if ((opaqueSeed20 | 1) == 0) {
             throw null;
-        }
-        if ((opaqueSeed20 ^ opaqueSeed20) != 0) {
         }
         this.state7 = List.of();
     }
@@ -11736,8 +11724,6 @@ lbl747:
     }
 
     private static /* synthetic */ double helper13(double d, double d2, double d3, RecordData001 recordData001) {
-        if ((opaqueSeed20 ^ opaqueSeed20) != 0) {
-        }
         RecordData001 recordData0012 = recordData001;
         double d4 = d3;
         double d5 = d2;
@@ -12604,8 +12590,6 @@ lbl481:
     }
 
     public static /* synthetic */ Color helper16(MinecartTrackerModule minecartTrackerModule) {
-        if ((opaqueSeed20 ^ opaqueSeed20) != 0) {
-        }
         return minecartTrackerModule.state6;
     }
 
